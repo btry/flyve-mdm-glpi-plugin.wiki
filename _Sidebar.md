@@ -3,4 +3,4 @@
 * How to use
 * How it works
 * How to build
-* Developer documentation
+* Code documentation
