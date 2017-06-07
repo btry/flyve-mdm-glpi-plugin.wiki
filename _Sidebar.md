@@ -1,6 +1,6 @@
 * Home
 * How to install
 * How to use
-  * Plugin config option
-* How It Works
+* How it works
+* How to build
 * Developer documentation
