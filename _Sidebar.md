@@ -1,5 +1,5 @@
 * Home
-* How to install
+* [How to install](Installation)
 * How to use
 * How it works
 * How to build
