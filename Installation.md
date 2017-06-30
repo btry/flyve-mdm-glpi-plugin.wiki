@@ -326,3 +326,12 @@ Adapt the server, port and credentials to your setup.
 * The server is your MySQL or MariaDB IP or hostname
 * the port is  the listening port of your DBMS
 * user and password should be a user able to read only your DB. No need to grant any write access. You created these credentials while setting up the DBMS.
+
+## Configure the MQTT client service
+
+The backend needs to listen to MQTT messages sent by devices. It needs a daemon  acting as a MQTT client. a init.d script is provided in ```glpi/plugins/flyvemdm/scripts/service.sh```. Create a symlink to /etc/init.d
+```shell
+sudo cd /etc/init
+sudo ln -s /var/www/html/glpi/plugins/flyvemdm/scripts/service.sh /etc/init.d/flyvemdm
+sudo update-rc.d flyvemdm defaults
+```
