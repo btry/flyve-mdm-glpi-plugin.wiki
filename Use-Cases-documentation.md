@@ -1,1 +1,0 @@
-[Enrollment process](Enrollment_process)
