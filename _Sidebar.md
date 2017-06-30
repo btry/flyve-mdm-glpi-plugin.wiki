@@ -1,4 +1,4 @@
-* Home
+* [Home](Home)
 * [How to install](Installation)
 * How to use
 * [How it works](General-architecture)
