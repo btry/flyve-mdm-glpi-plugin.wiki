@@ -1,0 +1,87 @@
+PluginFlyvemdmGraph
+===============
+
+
+
+
+
+
+* Class name: PluginFlyvemdmGraph
+* Namespace: 
+* Parent class: CommonDBTM
+
+
+
+
+
+
+
+Methods
+-------
+
+
+### showInvitationsGraph
+
+    mixed PluginFlyvemdmGraph::showInvitationsGraph()
+
+
+
+
+
+* Visibility: **public**
+
+
+
+
+### showDevicesPerOSVersion
+
+    mixed PluginFlyvemdmGraph::showDevicesPerOSVersion()
+
+
+
+
+
+* Visibility: **public**
+
+
+
+
+### displayStackedBarGraph
+
+    void PluginFlyvemdmGraph::displayStackedBarGraph(string $title, array<mixed,string> $labels, array $series, array<mixed,string> $options, boolean $display)
+
+Display stacked bar graph
+
+
+
+* Visibility: **public**
+
+
+#### Arguments
+* $title **string** - &lt;p&gt;Graph title&lt;/p&gt;
+* $labels **array&lt;mixed,string&gt;** - &lt;p&gt;Labels to display&lt;/p&gt;
+* $series **array** - &lt;p&gt;Series data. An array of the form:
+[
+[&#039;name&#039; =&gt; &#039;a name&#039;, &#039;data&#039; =&gt; []],
+[&#039;name&#039; =&gt; &#039;another name&#039;, &#039;data&#039; =&gt; []]
+]&lt;/p&gt;
+* $options **array&lt;mixed,string&gt;** - &lt;p&gt;array of options&lt;/p&gt;
+* $display **boolean** - &lt;p&gt;Whether to display directly; defauts to true&lt;/p&gt;
+
+
+
+### checkEmptyLabels
+
+    void PluginFlyvemdmGraph::checkEmptyLabels(array $labels)
+
+Check and replace empty labels (picked from GLPI 9.2)
+
+
+
+* Visibility: **private**
+
+
+#### Arguments
+* $labels **array** - &lt;p&gt;Labels&lt;/p&gt;
+
+

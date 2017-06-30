@@ -1,0 +1,116 @@
+PluginFlyvemdmPolicy
+===============
+
+
+
+
+
+
+* Class name: PluginFlyvemdmPolicy
+* Namespace: 
+* Parent class: CommonDBTM
+
+
+
+
+
+Properties
+----------
+
+
+### $rightname
+
+    public string $rightname = 'flyvemdm:policy'
+
+
+
+
+
+* Visibility: **public**
+* This property is **static**.
+
+
+### $usenotepad
+
+    protected boolean $usenotepad = false
+
+
+
+
+
+* Visibility: **protected**
+
+
+### $usenotepadRights
+
+    protected boolean $usenotepadRights = false
+
+
+
+
+
+* Visibility: **protected**
+
+
+Methods
+-------
+
+
+### getFromDBBySymbol
+
+    mixed PluginFlyvemdmPolicy::getFromDBBySymbol($symbol)
+
+
+
+
+
+* Visibility: **public**
+
+
+#### Arguments
+* $symbol **mixed**
+
+
+
+### post_getFromDB
+
+    mixed PluginFlyvemdmPolicy::post_getFromDB()
+
+
+
+
+
+* Visibility: **public**
+
+
+
+
+### getTypeName
+
+    mixed PluginFlyvemdmPolicy::getTypeName($nb)
+
+Localized name of the type
+
+
+
+* Visibility: **public**
+* This method is **static**.
+
+
+#### Arguments
+* $nb **mixed** - &lt;p&gt;integer  number of item in the type (default 0)&lt;/p&gt;
+
+
+
+### getSearchOptions
+
+    mixed PluginFlyvemdmPolicy::getSearchOptions()
+
+
+
+
+
+* Visibility: **public**
+
+
+
