@@ -310,7 +310,7 @@ The status of the task is set to ```received```
 ```json
 {
     "lock": [
-        { "locknow" : "true|false""taskId": "28"}
+        { "locknow" : "true|false", "taskId": "28"}
     ]
 }
 ```
