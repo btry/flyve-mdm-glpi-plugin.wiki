@@ -379,7 +379,7 @@ Sub topic ```/FlyvemdmManifest/Status/Version```
 
 ## Online status
 
-The online status relies on will and testament feature of MQTT. Then a device goes online, it must send 
+The online status relies on will and testament feature of MQTT. When a device goes online, it must send 
 
 Sub topic ```/Status/Online```
 ```json
@@ -393,7 +393,7 @@ Sub topic ```/Status/Online```
 {"online": "false"}
 ```
 
-This way, when the Broker detects lossof connectivity with an agent, it will inform the backend that the devices gone offline.
+This way, when the Broker detects loss of connectivity with an agent, it will inform the backend that the devices gone offline.
 
 # Sources
 
