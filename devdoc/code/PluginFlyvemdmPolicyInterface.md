@@ -31,7 +31,7 @@ Methods
 
 
 #### Arguments
-* $policy **[PluginFlyvemdmPolicy](PluginFlyvemdmPolicy.md)**
+* $policy **[PluginFlyvemdmPolicy](PluginFlyvemdmPolicy)**
 
 
 
@@ -47,7 +47,7 @@ Check the policy may apply with respect of unicity constraint
 
 
 #### Arguments
-* $fleet **[PluginFlyvemdmFleet](PluginFlyvemdmFleet.md)**
+* $fleet **[PluginFlyvemdmFleet](PluginFlyvemdmFleet)**
 * $value **string**
 * $itemtype **string** - &lt;p&gt;the itemtype of an item&lt;/p&gt;
 * $itemId **integer** - &lt;p&gt;the id of an item&lt;/p&gt;
@@ -69,7 +69,7 @@ Check the unicity of the policy
 * $value **unknown**
 * $itemtype **unknown**
 * $itemId **unknown**
-* $fleet **[PluginFlyvemdmFleet](PluginFlyvemdmFleet.md)**
+* $fleet **[PluginFlyvemdmFleet](PluginFlyvemdmFleet)**
 
 
 
@@ -106,7 +106,7 @@ Check there is not a conflict with an already applied policy
 * $value **unknown**
 * $itemtype **unknown**
 * $itemId **unknown**
-* $fleet **[PluginFlyvemdmFleet](PluginFlyvemdmFleet.md)**
+* $fleet **[PluginFlyvemdmFleet](PluginFlyvemdmFleet)**
 
 
 
@@ -166,7 +166,7 @@ Actions done before a policy is applied to a fleet
 
 
 #### Arguments
-* $fleet **[PluginFlyvemdmFleet](PluginFlyvemdmFleet.md)**
+* $fleet **[PluginFlyvemdmFleet](PluginFlyvemdmFleet)**
 * $value **string**
 * $itemtype **mixed**
 * $itemId **mixed**
@@ -185,7 +185,7 @@ Actions done after a policy is unapplied to a fleet
 
 
 #### Arguments
-* $fleet **[PluginFlyvemdmFleet](PluginFlyvemdmFleet.md)**
+* $fleet **[PluginFlyvemdmFleet](PluginFlyvemdmFleet)**
 * $value **string**
 * $itemtype **mixed**
 * $itemId **mixed**
@@ -217,7 +217,7 @@ return policy value for display
 
 
 #### Arguments
-* $fleet_policy **[PluginFlyvemdmFleet_Policy](PluginFlyvemdmFleet_Policy.md)**
+* $fleet_policy **[PluginFlyvemdmFleet_Policy](PluginFlyvemdmFleet_Policy)**
 
 
 

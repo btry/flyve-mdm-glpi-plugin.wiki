@@ -235,7 +235,7 @@ $this->policy->field['group']
 
 
 #### Arguments
-* $item **[PluginFlyvemdmNotifiable](PluginFlyvemdmNotifiable.md)**
+* $item **[PluginFlyvemdmNotifiable](PluginFlyvemdmNotifiable)**
 * $groups **mixed**
 
 
@@ -252,7 +252,7 @@ MQTT publish all policies applying to the fleet
 
 
 #### Arguments
-* $item **[PluginFlyvemdmNotifiable](PluginFlyvemdmNotifiable.md)**
+* $item **[PluginFlyvemdmNotifiable](PluginFlyvemdmNotifiable)**
 * $groups **array** - &lt;p&gt;the notifiable is updated only for the following policies groups&lt;/p&gt;
 
 
@@ -271,7 +271,7 @@ non applied policies of the same group
 
 #### Arguments
 * $group **string** - &lt;p&gt;name of a group of policies&lt;/p&gt;
-* $fleet **[PluginFlyvemdmFleet](PluginFlyvemdmFleet.md)** - &lt;p&gt;fleet the group will built for&lt;/p&gt;
+* $fleet **[PluginFlyvemdmFleet](PluginFlyvemdmFleet)** - &lt;p&gt;fleet the group will built for&lt;/p&gt;
 
 
 
@@ -288,7 +288,7 @@ Removes persisted MQTT messages for groups of policies
 
 
 #### Arguments
-* $item **[PluginFlyvemdmNotifiable](PluginFlyvemdmNotifiable.md)** - &lt;p&gt;a notifiable item&lt;/p&gt;
+* $item **[PluginFlyvemdmNotifiable](PluginFlyvemdmNotifiable)** - &lt;p&gt;a notifiable item&lt;/p&gt;
 * $groups **array** - &lt;p&gt;array of groups to delete&lt;/p&gt;
 
 
@@ -371,6 +371,6 @@ Processes
 
 
 #### Arguments
-* $fleet **[PluginFlyvemdmFleet](PluginFlyvemdmFleet.md)**
+* $fleet **[PluginFlyvemdmFleet](PluginFlyvemdmFleet)**
 
 

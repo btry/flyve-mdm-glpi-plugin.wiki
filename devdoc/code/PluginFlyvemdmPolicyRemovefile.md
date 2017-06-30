@@ -8,8 +8,8 @@ PluginFlyvemdmPolicyRemovefile
 
 * Class name: PluginFlyvemdmPolicyRemovefile
 * Namespace: 
-* Parent class: [PluginFlyvemdmPolicyBase](PluginFlyvemdmPolicyBase.md)
-* This class implements: [PluginFlyvemdmPolicyInterface](PluginFlyvemdmPolicyInterface.md)
+* Parent class: [PluginFlyvemdmPolicyBase](PluginFlyvemdmPolicyBase)
+* This class implements: [PluginFlyvemdmPolicyInterface](PluginFlyvemdmPolicyInterface)
 
 
 
@@ -75,11 +75,11 @@ Methods
 
 
 * Visibility: **public**
-* This method is defined by [PluginFlyvemdmPolicyInterface](PluginFlyvemdmPolicyInterface.md)
+* This method is defined by [PluginFlyvemdmPolicyInterface](PluginFlyvemdmPolicyInterface)
 
 
 #### Arguments
-* $policy **[PluginFlyvemdmPolicy](PluginFlyvemdmPolicy.md)**
+* $policy **[PluginFlyvemdmPolicy](PluginFlyvemdmPolicy)**
 
 
 
@@ -92,7 +92,7 @@ Check the value used to apply a policy is valid, and check the the item to link
 
 
 * Visibility: **public**
-* This method is defined by [PluginFlyvemdmPolicyInterface](PluginFlyvemdmPolicyInterface.md)
+* This method is defined by [PluginFlyvemdmPolicyInterface](PluginFlyvemdmPolicyInterface)
 
 
 #### Arguments
@@ -111,14 +111,14 @@ Check the unicity of the policy
 
 
 * Visibility: **public**
-* This method is defined by [PluginFlyvemdmPolicyInterface](PluginFlyvemdmPolicyInterface.md)
+* This method is defined by [PluginFlyvemdmPolicyInterface](PluginFlyvemdmPolicyInterface)
 
 
 #### Arguments
 * $value **unknown**
 * $itemtype **unknown**
 * $itemId **unknown**
-* $fleet **[PluginFlyvemdmFleet](PluginFlyvemdmFleet.md)**
+* $fleet **[PluginFlyvemdmFleet](PluginFlyvemdmFleet)**
 
 
 
@@ -131,7 +131,7 @@ Returns an array describing the policy applied vith the given value and item
 
 
 * Visibility: **public**
-* This method is defined by [PluginFlyvemdmPolicyInterface](PluginFlyvemdmPolicyInterface.md)
+* This method is defined by [PluginFlyvemdmPolicyInterface](PluginFlyvemdmPolicyInterface)
 
 
 #### Arguments
@@ -150,7 +150,7 @@ JSON decode properties for the policy and merges them with default values
 
 
 * Visibility: **protected**
-* This method is defined by [PluginFlyvemdmPolicyBase](PluginFlyvemdmPolicyBase.md)
+* This method is defined by [PluginFlyvemdmPolicyBase](PluginFlyvemdmPolicyBase)
 
 
 #### Arguments
@@ -168,11 +168,11 @@ Check the policy may apply with respect of unicity constraint
 
 
 * Visibility: **public**
-* This method is defined by [PluginFlyvemdmPolicyInterface](PluginFlyvemdmPolicyInterface.md)
+* This method is defined by [PluginFlyvemdmPolicyInterface](PluginFlyvemdmPolicyInterface)
 
 
 #### Arguments
-* $fleet **[PluginFlyvemdmFleet](PluginFlyvemdmFleet.md)**
+* $fleet **[PluginFlyvemdmFleet](PluginFlyvemdmFleet)**
 * $value **string**
 * $itemtype **string** - &lt;p&gt;the itemtype of an item&lt;/p&gt;
 * $itemId **integer** - &lt;p&gt;the id of an item&lt;/p&gt;
@@ -188,14 +188,14 @@ Check there is not a conflict with an already applied policy
 
 
 * Visibility: **public**
-* This method is defined by [PluginFlyvemdmPolicyInterface](PluginFlyvemdmPolicyInterface.md)
+* This method is defined by [PluginFlyvemdmPolicyInterface](PluginFlyvemdmPolicyInterface)
 
 
 #### Arguments
 * $value **unknown**
 * $itemtype **unknown**
 * $itemId **unknown**
-* $fleet **[PluginFlyvemdmFleet](PluginFlyvemdmFleet.md)**
+* $fleet **[PluginFlyvemdmFleet](PluginFlyvemdmFleet)**
 
 
 
@@ -208,7 +208,7 @@ Translate type_data field
 
 
 * Visibility: **public**
-* This method is defined by [PluginFlyvemdmPolicyInterface](PluginFlyvemdmPolicyInterface.md)
+* This method is defined by [PluginFlyvemdmPolicyInterface](PluginFlyvemdmPolicyInterface)
 
 
 
@@ -222,7 +222,7 @@ get the group the policy belongs to
 
 
 * Visibility: **public**
-* This method is defined by [PluginFlyvemdmPolicyInterface](PluginFlyvemdmPolicyInterface.md)
+* This method is defined by [PluginFlyvemdmPolicyInterface](PluginFlyvemdmPolicyInterface)
 
 
 
@@ -236,11 +236,11 @@ Actions done before a policy is applied to a fleet
 
 
 * Visibility: **public**
-* This method is defined by [PluginFlyvemdmPolicyInterface](PluginFlyvemdmPolicyInterface.md)
+* This method is defined by [PluginFlyvemdmPolicyInterface](PluginFlyvemdmPolicyInterface)
 
 
 #### Arguments
-* $fleet **[PluginFlyvemdmFleet](PluginFlyvemdmFleet.md)**
+* $fleet **[PluginFlyvemdmFleet](PluginFlyvemdmFleet)**
 * $value **string**
 * $itemtype **mixed**
 * $itemId **mixed**
@@ -256,11 +256,11 @@ Actions done after a policy is unapplied to a fleet
 
 
 * Visibility: **public**
-* This method is defined by [PluginFlyvemdmPolicyInterface](PluginFlyvemdmPolicyInterface.md)
+* This method is defined by [PluginFlyvemdmPolicyInterface](PluginFlyvemdmPolicyInterface)
 
 
 #### Arguments
-* $fleet **[PluginFlyvemdmFleet](PluginFlyvemdmFleet.md)**
+* $fleet **[PluginFlyvemdmFleet](PluginFlyvemdmFleet)**
 * $value **string**
 * $itemtype **mixed**
 * $itemId **mixed**
@@ -276,7 +276,7 @@ return HTML input to set policy value
 
 
 * Visibility: **public**
-* This method is defined by [PluginFlyvemdmPolicyInterface](PluginFlyvemdmPolicyInterface.md)
+* This method is defined by [PluginFlyvemdmPolicyInterface](PluginFlyvemdmPolicyInterface)
 
 
 
@@ -290,11 +290,11 @@ return policy value for display
 
 
 * Visibility: **public**
-* This method is defined by [PluginFlyvemdmPolicyInterface](PluginFlyvemdmPolicyInterface.md)
+* This method is defined by [PluginFlyvemdmPolicyInterface](PluginFlyvemdmPolicyInterface)
 
 
 #### Arguments
-* $fleet_policy **[PluginFlyvemdmFleet_Policy](PluginFlyvemdmFleet_Policy.md)**
+* $fleet_policy **[PluginFlyvemdmFleet_Policy](PluginFlyvemdmFleet_Policy)**
 
 
 
@@ -310,7 +310,7 @@ This method converts it back to the format used in the API
 Does nothing by default, override if needed
 
 * Visibility: **public**
-* This method is defined by [PluginFlyvemdmPolicyInterface](PluginFlyvemdmPolicyInterface.md)
+* This method is defined by [PluginFlyvemdmPolicyInterface](PluginFlyvemdmPolicyInterface)
 
 
 #### Arguments

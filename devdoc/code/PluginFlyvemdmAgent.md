@@ -9,7 +9,7 @@ PluginFlyvemdmAgent
 * Class name: PluginFlyvemdmAgent
 * Namespace: 
 * Parent class: CommonDBTM
-* This class implements: [PluginFlyvemdmNotifiable](PluginFlyvemdmNotifiable.md)
+* This class implements: [PluginFlyvemdmNotifiable](PluginFlyvemdmNotifiable)
 
 
 Constants
@@ -241,7 +241,7 @@ Print the computer's operating system form
 
 
 #### Arguments
-* $item **[PluginFlyvemdmAgent](PluginFlyvemdmAgent.md)**
+* $item **[PluginFlyvemdmAgent](PluginFlyvemdmAgent)**
 
 
 
@@ -258,7 +258,7 @@ Print the computer's operating system form
 
 
 #### Arguments
-* $item **[PluginFlyvemdmFleet](PluginFlyvemdmFleet.md)**
+* $item **[PluginFlyvemdmFleet](PluginFlyvemdmFleet)**
 
 
 
@@ -504,7 +504,7 @@ Send to an agent an up to date list of MQTT topics it must subscribe
 
 
 * Visibility: **public**
-* This method is defined by [PluginFlyvemdmNotifiable](PluginFlyvemdmNotifiable.md)
+* This method is defined by [PluginFlyvemdmNotifiable](PluginFlyvemdmNotifiable)
 
 
 
@@ -684,7 +684,7 @@ get the agents related to the notifiable
 
 
 * Visibility: **public**
-* This method is defined by [PluginFlyvemdmNotifiable](PluginFlyvemdmNotifiable.md)
+* This method is defined by [PluginFlyvemdmNotifiable](PluginFlyvemdmNotifiable)
 
 
 
@@ -698,7 +698,7 @@ get the applications related to the notifiable
 
 
 * Visibility: **public**
-* This method is defined by [PluginFlyvemdmNotifiable](PluginFlyvemdmNotifiable.md)
+* This method is defined by [PluginFlyvemdmNotifiable](PluginFlyvemdmNotifiable)
 
 
 
@@ -712,7 +712,7 @@ get the files related to the notifiable
 
 
 * Visibility: **public**
-* This method is defined by [PluginFlyvemdmNotifiable](PluginFlyvemdmNotifiable.md)
+* This method is defined by [PluginFlyvemdmNotifiable](PluginFlyvemdmNotifiable)
 
 
 
@@ -726,7 +726,7 @@ get the fleet attached to the notifiable
 
 
 * Visibility: **public**
-* This method is defined by [PluginFlyvemdmNotifiable](PluginFlyvemdmNotifiable.md)
+* This method is defined by [PluginFlyvemdmNotifiable](PluginFlyvemdmNotifiable)
 
 
 
@@ -801,7 +801,7 @@ If debug node is disabled, disable detailed error messages
 
 
 #### Arguments
-* $invitation **[PluginFlyvemdmInvitation](PluginFlyvemdmInvitation.md)**
+* $invitation **[PluginFlyvemdmInvitation](PluginFlyvemdmInvitation)**
 * $event **mixed**
 
 
@@ -818,8 +818,8 @@ Update settings related to fleet change
 
 
 #### Arguments
-* $old **[PluginFlyvemdmFleet](PluginFlyvemdmFleet.md)** - &lt;p&gt;old fleet&lt;/p&gt;
-* $new **[PluginFlyvemdmFleet](PluginFlyvemdmFleet.md)** - &lt;p&gt;new fleet&lt;/p&gt;
+* $old **[PluginFlyvemdmFleet](PluginFlyvemdmFleet)** - &lt;p&gt;old fleet&lt;/p&gt;
+* $new **[PluginFlyvemdmFleet](PluginFlyvemdmFleet)** - &lt;p&gt;new fleet&lt;/p&gt;
 
 
 
@@ -845,7 +845,7 @@ Send a MQTT message
 
 
 * Visibility: **public**
-* This method is defined by [PluginFlyvemdmNotifiable](PluginFlyvemdmNotifiable.md)
+* This method is defined by [PluginFlyvemdmNotifiable](PluginFlyvemdmNotifiable)
 
 
 #### Arguments

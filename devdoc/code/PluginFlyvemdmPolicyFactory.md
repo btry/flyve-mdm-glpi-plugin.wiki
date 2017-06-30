@@ -31,7 +31,7 @@ Create an empty policy by type
 
 
 #### Arguments
-* $policyData **[PluginFlyvemdmPolicy](PluginFlyvemdmPolicy.md)**
+* $policyData **[PluginFlyvemdmPolicy](PluginFlyvemdmPolicy)**
 
 
 

@@ -9,7 +9,7 @@ PluginFlyvemdmFleet
 * Class name: PluginFlyvemdmFleet
 * Namespace: 
 * Parent class: CommonDBTM
-* This class implements: [PluginFlyvemdmNotifiable](PluginFlyvemdmNotifiable.md)
+* This class implements: [PluginFlyvemdmNotifiable](PluginFlyvemdmNotifiable)
 
 
 
@@ -222,7 +222,7 @@ Maybe used to add another check for deletion
 
 
 * Visibility: **public**
-* This method is defined by [PluginFlyvemdmNotifiable](PluginFlyvemdmNotifiable.md)
+* This method is defined by [PluginFlyvemdmNotifiable](PluginFlyvemdmNotifiable)
 
 
 
@@ -288,7 +288,7 @@ get the agents related to the notifiable
 
 
 * Visibility: **public**
-* This method is defined by [PluginFlyvemdmNotifiable](PluginFlyvemdmNotifiable.md)
+* This method is defined by [PluginFlyvemdmNotifiable](PluginFlyvemdmNotifiable)
 
 
 
@@ -302,7 +302,7 @@ get the fleet attached to the notifiable
 
 
 * Visibility: **public**
-* This method is defined by [PluginFlyvemdmNotifiable](PluginFlyvemdmNotifiable.md)
+* This method is defined by [PluginFlyvemdmNotifiable](PluginFlyvemdmNotifiable)
 
 
 
@@ -316,7 +316,7 @@ get the applications related to the notifiable
 
 
 * Visibility: **public**
-* This method is defined by [PluginFlyvemdmNotifiable](PluginFlyvemdmNotifiable.md)
+* This method is defined by [PluginFlyvemdmNotifiable](PluginFlyvemdmNotifiable)
 
 
 
@@ -330,7 +330,7 @@ get the files related to the notifiable
 
 
 * Visibility: **public**
-* This method is defined by [PluginFlyvemdmNotifiable](PluginFlyvemdmNotifiable.md)
+* This method is defined by [PluginFlyvemdmNotifiable](PluginFlyvemdmNotifiable)
 
 
 
@@ -377,7 +377,7 @@ Send a MQTT message
 
 
 * Visibility: **public**
-* This method is defined by [PluginFlyvemdmNotifiable](PluginFlyvemdmNotifiable.md)
+* This method is defined by [PluginFlyvemdmNotifiable](PluginFlyvemdmNotifiable)
 
 
 #### Arguments
