@@ -10,7 +10,7 @@ Any connection through an untrusted network is encrypted.
 
 A mobile device cannot guarantee a permanent connection with the backend. The M2M protocol provides features to handle loss of connectivity and guarantee delivery of important messages in both directions. The agent takes control of the device to maintain a minimal connectivity with the backend server via the M2M protocol and execute requests from the backend.
 
-![](../../pics/general-architecture.png)
+![](general-architecture.png)
 
 The certificate delivery server needs a private key to complete its role. It must communicate only with the backend and no communication is allowed from internet or any other unstrusted network. It must run on a distinct server from the backend, the M2M server and the web User Interface.
 
