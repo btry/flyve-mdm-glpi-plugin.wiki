@@ -1,7 +1,7 @@
 * Home
 * [How to install](Installation)
 * How to use
-* How it works
+* [How it works](General-architecture)
 * How to build
 * [Code documentation](ApiIndex)
 * [Use Cases documentation](Use-Cases-documentation)
