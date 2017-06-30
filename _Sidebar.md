@@ -4,4 +4,4 @@
 * How it works
 * How to build
 * Code documentation
-* [Use Cases documentation](devdoc/Use-Cases-documentation.md)
+* [Use Cases documentation](wiki/devdoc/Use-Cases-documentation.md)
