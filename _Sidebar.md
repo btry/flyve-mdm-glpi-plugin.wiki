@@ -3,5 +3,5 @@
 * How to use
 * How it works
 * How to build
-* Code documentation
+* [Code documentation](ApiIndex)
 * [Use Cases documentation](Use-Cases-documentation)
