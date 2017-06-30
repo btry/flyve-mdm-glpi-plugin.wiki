@@ -318,7 +318,7 @@ The status of the task is set to ```received```
 ```
 {
     "encryption": [
-        { "storageEncryption" : "true|false""taskId": "27"}
+        { "storageEncryption" : "true|false", "taskId": "27"}
     ]
 }
 ```
