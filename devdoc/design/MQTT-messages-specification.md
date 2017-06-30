@@ -68,7 +68,7 @@ QoS of the message = 1
 
 Sub topic ```/Command/Wipe```
 
-```
+```json
 {
     "wipe" : "now"
 }
@@ -82,8 +82,8 @@ QoS of the message = 2
 
 Sub topic ```Command/Ping```
 
-```
- {
+```json
+{
     "query" : "Ping"
 }
 ```
@@ -98,7 +98,7 @@ Sub topic ```Status/Ping```
 
 Sub topic ```Command/Geolocate```
 
-``` 
+```json
 {
     "query" : "Geolocate"
 }
@@ -114,7 +114,7 @@ Sub topic ```Status/Geolocation```
 
 Sub topic ```Command/Unenroll```
 
-```
+```json
  {
     "unenroll": "Now"
 }
@@ -133,7 +133,7 @@ There are many policies available. Some may be applied, some not.
 When the backend needs to notify a fleet or an agent about new policy settings, the backends send all policies actually applied, in a single message. 
 
 Example :
-```
+```json
 {
     "policies": [
         { "passwordQuality" : "PASSWORD_QUALITY_ALPHABETIC", "taskId": "1"},
@@ -151,7 +151,7 @@ Example :
 
 Policies are sent to the subtopic ```Command/<PolicyGroup>```. PolicyGroup is meant to group in a single MQTT message all policies which belong to this group. If a single policy of the group must be updated, all other policies of the same group will be updated too, no matter their value did not change. If some policies in the group are not set for a fleet they will b e sent with a default value and without a taskId
 
-```
+```json
 {
     "policies": [
         { "passwordEnabled": "true|false", "taskId": "2"},
@@ -170,7 +170,7 @@ Policies are sent to the subtopic ```Command/<PolicyGroup>```. PolicyGroup is me
 ```
 
 Below is an actual example of policies for password settings
-```
+```json
 {
     "policies": [
         { "passwordEnabled": "true", "taskId": "2"},
@@ -200,7 +200,7 @@ Deployment and removal of application may share the samme MQTT message.
 
 ##### Three deployment policies are applied to a single fleet target
 
-```
+```json
 {
     "application" : [
         {"deployApp" : "org.fdroid.fdroid", "id" : "1", "version": "18", "taskId": "11"},
@@ -216,7 +216,7 @@ The status of the task is set to  ```sent```
 ### When the device receives a application deployment policy
 
 The agent sends the following MQTT message to its topic ```<serial>/Status/Install```:
-```
+```json
 {
     "ack": [
         {"name": "org.fdroid.fdroid"},
@@ -229,7 +229,7 @@ The status of the task is set to ```received```
 
 ##### One application removal policies is applied to a fleet target
 
-```
+```json
 {
     "application" : [
         {
@@ -242,7 +242,7 @@ The status of the task is set to ```received```
 
 ##### Deployemnt and removal of applications might share the same message
 
-```
+```json
 {
    "application": [
       {
@@ -269,7 +269,7 @@ The status of the task is set to ```received```
 
 #### Example of file deployment policy
 
-```
+```json
 {
    "file": [
       {
@@ -283,7 +283,8 @@ The status of the task is set to ```received```
 ```
 
 #### Example of file removal policy
-```
+
+```json
 {
    "file": [
       {
@@ -296,7 +297,7 @@ The status of the task is set to ```received```
 
 ### Peripheral related policies
 
-```
+```json
 {
     "camera": [
         { "disableCamera" : "true|false", "taskId": "25"}
@@ -306,7 +307,7 @@ The status of the task is set to ```received```
 
 ### Device access policies
 
-```
+```json
 {
     "lock": [
         { "locknow" : "true|false""taskId": "28"}
@@ -327,7 +328,7 @@ The status of the task is set to ```received```
 
 3 policies are available, a registered user can choose to apply only some of them. This means the array in the JSON may contain a subset of the JSON array below.
 
-```
+```json
 {
     "connectivity": [
         { "disableWifi" : "true|false"}
@@ -338,7 +339,7 @@ The status of the task is set to ```received```
 ```
 ## (Uhuru Mobile) Applications available from the launcher
 
-```
+```json
 {
     "launcher": 
         { "code" : "update|start|unlock",
@@ -368,7 +369,7 @@ This subtopic contains metadata about Flyve MDM published to each device. This i
 
 Sub topic ```/FlyvemdmManifest/Status/Version```
 
-```
+```json
 {
     "version":"0.6.0"
 }
@@ -381,14 +382,14 @@ Sub topic ```/FlyvemdmManifest/Status/Version```
 The online status relies on will and testament feature of MQTT. Then a device goes online, it must send 
 
 Sub topic ```/Status/Online```
-```
+```json
 {"online": "true"}
 ```
 
 When the device connects it must set a will and testmament message wich will fire to the backend from the Broker on behalf of  the agent.
 
 Sub topic ```/Status/Online```
-```
+```json
 {"online": "false"}
 ```
 
