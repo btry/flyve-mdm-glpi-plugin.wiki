@@ -31,6 +31,13 @@ This plugin depends on GLPI, FusionInventory for GLPI and some packages
 
 You will probably ask why you need a specific version of GLPI. Flyve MDM relies on a rest API GLPI developed recently. Flyve MDM requires some improvements which are not in the latest stable relase of GLPI. The specific version of GLPI we provide is the latest stable version, with a few backports from the development versions, to satisfy our needs.
 
+### Compatibility matrix
+
+|GLPI|9.1.1|9.1.2|9.1.3|9.2.0|
+|:----|----|----|----|---|
+|Flyve MDM|1.x.x|1.x.x|1.x.x| 2.0.0-dev |
+|FusionInventory|9.1-1.1|9.1-1.1|9.1-1.1|master branch|
+
 You should have a directory structure like this :
 
 ![GLPI tree structure](pics/glpi-tree-structure.png "GLPI tree structure")
