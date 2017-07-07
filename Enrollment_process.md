@@ -12,7 +12,8 @@ After the enollment the agent must connect to the MQTT broker. The serial of the
 
 ### Content in the QR code and deeplink
 
-The QR code abd the deeplink contains:
+The QR code abd the deeplink contains a base 64 encoded json object. This object has the following properties:
+
 - the URL of the backend for REST API requests
 - a user API token
 - an invitation token
@@ -27,7 +28,6 @@ All fields related to the helpdesk may be not populated by the administrators.
 The URL of the backend is the base for requests built by the client, which must be suffixed by the endpoint to reach. See the GLPI documentation to know more about the rest API of GLPI.
 https://github.com/glpi-project/glpi/blob/master/apirest.md
 
-
 ```json
 {
   "url":"http://api.domain.com/",
@@ -37,7 +37,7 @@ https://github.com/glpi-project/glpi/blob/master/apirest.md
   "support_phone": "+33123456789",
   "support_website": "https://support.company.com",
   "support_email": "support@company.com",
-  "support_address": "1 company's road\ncompany's city\ncompany's coundtry"
+  "support_address": "1 company's road\ncompany's city\ncompany's country"
 }
 ```
 
@@ -115,7 +115,7 @@ Answer :
 ```
 
 ### Instanciation of the agent
-After a session token is acquired, the agent must create itself in the platform
+After a session token is acquired, the agent must create itself in the platform. It must send its serial number or its UUID. Sending both is recommended to avoid inventory problems.
 
 ```
 POST http://api.domain.com/PluginFlyvemdmAgent?session_token=83af7e620c83a50a18d3eac2f6ed05a3ca0bea62
@@ -130,9 +130,10 @@ Payload
     "_email": "emailaddress@domain.com",
     "_invitation_token": "lkhjfkgsdf546634s",
     "_serial": "0123456ATDJ-045",
+    "_uuid": "49D53434-0200-9D08-9000-01DEA9028055",
     "csr": "",
     "firstname": "my first name",
-    "lastname": "my lastname"
+    "lastname": "my lastname",
     "version": "0.99.0"
   }
 }
