@@ -2,40 +2,48 @@
 
 ## Enrollment requests
 
-The guest user enrolls himself using a QR code sent by email, and containing useful data to build several HTTP requests.
+The guest user enrolls himself using a QR code or a deeplink sent by email. They both contain the same useful data to build several HTTP requests.
 
-The QR code contains:
-- the URL of the backend for REST API requests
-- a user token
-- an invitation token
-
-The URL of the backend is the base for requests builds by the client, which must be suffixed by the endpoint to reach. See the GLPI documentation to know more about the rest API of GLPI.
-https://github.com/glpi-project/glpi/blob/master/apirest.md
-
-The Flyve MDM plugin for GLPI provides new endpoints matching the itemtypes it provides for its own needs.
-
-The user token is a token to authenticate against the REST API. When an administrator invites someone to enroll his devices, a account is created. The login is the email address provided by the administrator. The user token is unique among all user accounts. Using it alone is sufficient to get a session, as described in GLPI documentation.
+The user token is a token to authenticate against the REST API. When an administrator invites someone to enroll his devices, a account is created. The login is the email address provided by the administrator. The user API token is unique among all user accounts. Using it alone is sufficient to get a session, as described in GLPI documentation.
 
 The invitation token is a hash with limited lifetime to identify the invitation being used at enrollment time.
 
-After the enollment the agent must connect to the MQTT broker. Credollmentthe serial of the device and the password sent by the backend in the enn
+After the enollment the agent must connect to the MQTT broker. The serial of the device and the password sent by the backend in the enrollment process are the credentials.
 
-### Content in the QR code
+### Content in the QR code and deeplink
 
-- the Base URL to the Flyve MDM platform
-- a User token for user authentifaction (required to get an acces to the API)
-- an Invitation token to find which invitation to use
+The QR code abd the deeplink contains:
+- the URL of the backend for REST API requests
+- a user API token
+- an invitation token
+- the name of the company's helpdesk
+- the phone of the company's helpdesk
+- the website of the company's helpdesk
+- the email of the company's helpdesk
+- the address of the company's helpdesk
+
+All fields related to the helpdesk may be not populated by the administrators.
+
+The URL of the backend is the base for requests built by the client, which must be suffixed by the endpoint to reach. See the GLPI documentation to know more about the rest API of GLPI.
+https://github.com/glpi-project/glpi/blob/master/apirest.md
+
 
 ```json
 {
   "url":"http://api.domain.com/",
   "user_token":"45erjbudklq5865sdkjhjks", 
-  "invitation_token":"lkhjfkgsdf546634s"
+  "invitation_token":"lkhjfkgsdf546634s",
+  "support_name": "company's helpdesk",
+  "support_phone": "+33123456789",
+  "support_website": "https://support.company.com",
+  "support_email": "support@company.com",
+  "support_address": "1 company's road\ncompany's city\ncompany's coundtry"
 }
 ```
 
 ### Obtaining a session token
-The agent must first acquire a session token issuing a query like this:
+The agent must first acquire a session token issuing a request like this:
+
 ```
 GET http://api.domain.com/initSession?user_token=45erjbudklq5865sdkjhjks
 Content-Type: application/json
@@ -43,6 +51,7 @@ Content-Type: application/json
 Note: **the header is required**
 
 Answer :
+
 ```
 200 OK
 {
@@ -51,31 +60,36 @@ Answer :
 ```
 
 ### Check the current profile
-The user may have access to his entity either by the registered profile, either by the guest profile, either both (if a registered user enrolls his own device).
-To ensure the device always use the guest profile the device must run this query
+GLPI requires users have at least one profile to allow them to login. When users have several profiles, they need 
+to send a request to switch between them. This may happen if a user enrolls his own device.
+
+To ensure the device always use the guest profile of the user the device must run this request
+
 ```
 GET http://api.domain.com/getFullSession?session_token=83af7e620c83a50a18d3eac2f6ed05a3ca0bea62
 Content-Type: application/json
 ```
+
 Note: **the header is required**
 
 Answer (truncated) : 
+
 ```
+200 OK
 {
   "glpi_plugins": {
     "1": "flyvemdm",
     "2": "fusioninventory"
   },
 
-( ... )
+  "snip": "many content here, not shown",
 
-"glpiactiveprofile": {
+  "glpiactiveprofile": {
     "id": 9,
     "name": "Flyve MDM guest users",
-    ( ... )
   },
 
-  ( ... )
+  "snip": "many content here, not shown",
 
   "plugin_flyvemdm_guest_profiles_id": 9
 }
@@ -89,11 +103,13 @@ Many data are returned. The agent must read inside glpiactiveprofile the value *
 GET http://api.domain.com/changeActiveProfile?profiles_id=9&session_token=83af7e620c83a50a18d3eac2f6ed05a3ca0bea62
 Content-Type: application/json
 ```
+
 Note: **the header is required**
 
 Note the value **profiles_id** in the query string. The value must match **plugin_flyvemdm_guest_profiles_id** in the previous request
 
 Answer : 
+
 ```
 200 OK
 ```
@@ -105,8 +121,10 @@ After a session token is acquired, the agent must create itself in the platform
 POST http://api.domain.com/PluginFlyvemdmAgent?session_token=83af7e620c83a50a18d3eac2f6ed05a3ca0bea62
 Content-Type: application/json
 ```
+
 Payload 
-```
+
+```json
 {"input":
   {
     "_email": "emailaddress@domain.com",
@@ -123,8 +141,9 @@ Payload
 Note: csr is a certificate signing request : not fully implemented for now.
 
 Answer if the enrollment fails, an JSON array is returned
-400 Bad Request
+
 ```
+400 Bad Request
 [
   "ERROR_GLPI_ADD",
   "wrong email address"
@@ -135,8 +154,9 @@ The second string is an error message displayable to the user.
 
 Answer if the enrollment succeeds
 ---------------------------------
-200 OK
+
 ```
+200 OK
 {
   "id": "17"
 }
@@ -152,8 +172,9 @@ Content-Type: application/json
 ```
 
 Answer if the request succeeds
-200 OK
+
 ```
+200 OK
 {
   "id": 65,
   "name": "user5@teclib.com",
@@ -208,10 +229,13 @@ The answer should contain an empty body
 
 Answer if the request succeeds
 
+```
 200 OK
-
+```
 Answer if the request fails
 
+```
 400 Bad Request
+```
 
 After logout, the session token provided in the invitation must be forgotten.
