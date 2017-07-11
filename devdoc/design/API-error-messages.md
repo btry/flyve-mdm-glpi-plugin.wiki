@@ -183,3 +183,11 @@ All itemtypes may produce the error messages from GLPi, depending on theyr HTTP 
 | 400 | ERROR_GLPI_ADD | Failed to create default fleet |
 | 400 | ERROR_GLPI_ADD | Passwords are different |
 | 400 | ERROR_GLPI_ADD | Password too short |
+
+## PluginFlyvemdmdemoAccountvalidation
+| HTTP status | Error symbol | error message |
+|----|----|----|
+| 400 | ERROR_GLPI_ADD | Validation token missing | 
+| 400 | ERROR_GLPI_ADD | Validation token is invalid | 
+| 400 | ERROR_GLPI_ADD | Validation token expired | 
+| 400 | ERROR_GLPI_ADD | Failed to find your account | 
