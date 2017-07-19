@@ -90,7 +90,7 @@ Many data are returned. The agent must read inside glpiactiveprofile the value *
 #### Switch to guest profile
 
 ```
-GET http://api.domain.com/changeActiveProfile?profiles_id=9&session_token=83af7e620c83a50a18d3eac2f6ed05a3ca0bea62
+POST http://api.domain.com/changeActiveProfile?profiles_id=9&session_token=83af7e620c83a50a18d3eac2f6ed05a3ca0bea62
 Content-Type: application/json
 ```
 
