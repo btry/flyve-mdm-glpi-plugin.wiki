@@ -12,33 +12,23 @@ After the enollment the agent must connect to the MQTT broker. The serial of the
 
 ### Content in the QR code and deeplink
 
-The QR code abd the deeplink contains a base 64 encoded json object. This object has the following properties:
+The QR code and the deeplink contains some semicolon separated fields like a CSV format:
 
 - the URL of the backend for REST API requests
 - a user API token
 - an invitation token
 - the name of the company's helpdesk
-- the phone of the company's helpdesk
-- the website of the company's helpdesk
+- the phone number of the company's helpdesk
+- the website of the company's helpdesk 
 - the email of the company's helpdesk
-- the address of the company's helpdesk
 
-All fields related to the helpdesk may be not populated by the administrators.
+All fields related to the helpdesk may be not populated by the administrators. The fields are ordered.
 
 The URL of the backend is the base for requests built by the client, which must be suffixed by the endpoint to reach. See the GLPI documentation to know more about the rest API of GLPI.
 https://github.com/glpi-project/glpi/blob/master/apirest.md
 
-```json
-{
-  "url":"http://api.domain.com/",
-  "user_token":"45erjbudklq5865sdkjhjks", 
-  "invitation_token":"lkhjfkgsdf546634s",
-  "support_name": "company's helpdesk",
-  "support_phone": "+33123456789",
-  "support_website": "https://support.company.com",
-  "support_email": "support@company.com",
-  "support_address": "1 company's road\ncompany's city\ncompany's country"
-}
+```
+http://api.domain.com/;45erjbudklq5865sdkjhjks;lkhjfkgsdf546634s;company's helpdesk;033123456789;https://support.company.com;support@company.com
 ```
 
 ### Obtaining a session token
