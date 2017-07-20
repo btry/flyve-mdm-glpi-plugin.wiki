@@ -15,7 +15,7 @@ After the enollment the agent must connect to the MQTT broker. The serial of the
 The QR code and the deeplink contains some semicolon separated fields like a CSV format:
 
 - the URL of the backend for REST API requests
-- a user API token
+- a user API token belonging to a human user account
 - an invitation token
 - the name of the company's helpdesk
 - the phone number of the company's helpdesk
@@ -96,16 +96,30 @@ Content-Type: application/json
 
 Note: **the header is required**
 
-Note the value **profiles_id** in the query string. The value must match **plugin_flyvemdm_guest_profiles_id** in the previous request
+Note the value **profiles_id** in the query string. The value must match **plugin_flyvemdm_guest_profiles_id** found in the previous request
 
-Answer : 
+#### Answer if the request fails
+
+```
+404 Item not found
+```
+The requested profile is not available or does not exists.
+
+```
+400 Bad Request
+```
+The request is probably malformed.
+
+In both cases, the enrollment cannot continue.
+
+#### Answer if the request succeeds
 
 ```
 200 OK
 ```
 
 ### Instanciation of the agent
-After a session token is acquired, the agent must create itself in the platform. It must send its serial number or its UUID. Sending both is recommended to avoid inventory problems.
+After a session token is acquired, the agent must create itself in the backend. It must send its serial number or its UUID. Sending both is recommended to avoid inventory problems.
 
 ```
 POST http://api.domain.com/PluginFlyvemdmAgent?session_token=83af7e620c83a50a18d3eac2f6ed05a3ca0bea62
@@ -131,7 +145,8 @@ Payload
 
 Note: csr is a certificate signing request : not fully implemented for now.
 
-Answer if the enrollment fails, an JSON array is returned
+#### Answer if the request fails
+Answer if the enrollment fails, a JSON array is returned
 
 ```
 400 Bad Request
@@ -143,8 +158,9 @@ Answer if the enrollment fails, an JSON array is returned
 The first string is a software error code.
 The second string is an error message displayable to the user.
 
-Answer if the enrollment succeeds
----------------------------------
+If the request fails, the enrollment cannot continue.
+
+#### Answer if the request succeeds
 
 ```
 200 OK
@@ -162,7 +178,7 @@ GET http://api.domain.com/PluginFlyvemdmAgent/17?session_token=83af7e620c83a50a1
 Content-Type: application/json
 ```
 
-Answer if the request succeeds
+#### Answer if the request succeeds
 
 ```
 200 OK
@@ -209,6 +225,8 @@ Note: the property certificate in the JSON payload is the certificate delivered 
 **api_token**: to consume API from GLPI. Used to downlaod files and applications from HTTP(S).
 **mqttpasswd**: password to access MQTT. Login is the serial of the device.
 
+The api_token delivered by this request replaces the user_token used in the first request **initSession**. The agent must forget the user_token and save for later use the api_token received from this request.
+
 ### Logout after enrollment
 
 ```
@@ -216,17 +234,15 @@ GET http://api.domain.com/killSession?session_token=83af7e620c83a50a18d3eac2f6ed
 Content-Type: application/json
 ```
 
-The answer should contain an empty body
+The answer should contain an empty body.
 
-Answer if the request succeeds
+#### Answer if the request succeeds
 
 ```
 200 OK
 ```
-Answer if the request fails
+#### Answer if the request fails
 
 ```
 400 Bad Request
 ```
-
-After logout, the session token provided in the invitation must be forgotten.
