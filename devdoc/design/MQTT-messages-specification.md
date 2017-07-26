@@ -27,6 +27,7 @@ MQTT messages are JSON strings
 |  |  |  +- Status/Install
 |  |  |  +- Status/Unenroll
 |  |  |  +- Status/Task
+|  |  |  +- Status/Online
 |  |  |  
 |  |  +- <2nd Device's serial ...>
 |  |  +- <Nth Device's serial >
@@ -375,25 +376,6 @@ Sub topic ```/FlyvemdmManifest/Status/Version```
 }
 ```
 
-# MQTT messages sent by the agent
-
-## Online status
-
-The online status relies on will and testament feature of MQTT. When a device goes online, it must send 
-
-Sub topic ```/Status/Online```
-```json
-{"online": "true"}
-```
-
-When the device connects it must set a will and testmament message wich will fire to the backend from the Broker on behalf of  the agent.
-
-Sub topic ```/Status/Online```
-```json
-{"online": "false"}
-```
-
-This way, when the Broker detects loss of connectivity with an agent, it will inform the backend that the devices gone offline.
 
 # Sources
 
