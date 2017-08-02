@@ -6,7 +6,7 @@ MQTT messages are JSON strings
 
 ```
 /
-+- <flyvemdmManifest>
++- <FlyvemdmManifest>
 |  +- Status
 |  |   +- Version
 |
