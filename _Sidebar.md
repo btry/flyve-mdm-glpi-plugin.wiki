@@ -7,3 +7,4 @@
 * How to build
 * [Code documentation](ApiIndex)
 * [Use Cases documentation](Use-Cases-documentation)
+* [REST API specification](REST-API-index)
