@@ -1,3 +1,14 @@
+# Index
+
+* [Subscribe](#subscription-to-topics)
+* [Device status policies](#device-status-policies)
+* [Ping](#ping-query)
+* [Geolocation](#geolocation-query)
+* [File deployment policies](#file-deployment-policies)
+* [Application deployment policies](#application-deployment-policies)
+* [Device access policies](#device-access-policies)
+* [Task status](#task-status)
+
 # Introduction
 
 MQTT messages are JSON strings
@@ -45,13 +56,36 @@ MQTT messages are JSON strings
 +- <Nth entity-ID>
 ```
 
-# MQTT messages sent by the plugin
+# MQTT message for policy deployment
 
-## Subscription to topics after assignation of a device to a fleet
+There are many policies available. Some may be applied, some not.
+
+When the backend needs to notify a fleet or an agent about new policy settings, the backends send all policies actually applied, in a single message. 
+
+Example :
+```json
+{
+    "policies": [
+        { "passwordQuality" : "PASSWORD_QUALITY_ALPHABETIC", "taskId": "1"},
+        { "passwordMinLowerCase" : "6", "taskId": "3"},
+        { "passwordMinUpperCase" : "2", "taskId": "4"},
+        { "MaximumFailedPasswordsForWipe" : "6", "taskId": "9"}
+    ],
+    "encryption": [
+         { "setEncryption" : "true", "taskId": "11"}
+    ]
+}
+```
+
+# MQTT messages sent by the backend
+
+## Subscription to topics
+
+Subscription to a fleet occurs when a device enrolls, and when an administrator moves a device from a fleet to an other.
 
 The database model makes a device is assigned to one and only one fleet. However the JSON format in the message allows a possible removal of this contraint in the future.
 
-Sub topic ```/Command/Subscription```
+Sub topic ```/Command/Subscribe```
 
 ```
 {
@@ -65,21 +99,9 @@ Sub topic ```/Command/Subscription```
 
 QoS of the message = 1
 
-## Wipe command
+## Device status policies
 
-Sub topic ```/Command/Wipe```
-
-```json
-{
-    "wipe" : "now"
-}
-```
-
-QoS of the message = 2
-
-
-## Ping query
-
+### Ping query
 
 Sub topic ```Command/Ping```
 
@@ -94,7 +116,7 @@ Expected answer
 Sub topic ```Status/Ping```
 ``` ! ```
 
-## Geolocation query
+### Geolocation query
 
 
 Sub topic ```Command/Geolocate```
@@ -126,27 +148,6 @@ Expected answer
 Subtopic ```Status/Unenroll```
 
 ```{"unenroll": "unenrolled"}```
-
-## MQTT message for policy deployment
-
-There are many policies available. Some may be applied, some not.
-
-When the backend needs to notify a fleet or an agent about new policy settings, the backends send all policies actually applied, in a single message. 
-
-Example :
-```json
-{
-    "policies": [
-        { "passwordQuality" : "PASSWORD_QUALITY_ALPHABETIC", "taskId": "1"},
-        { "passwordMinLowerCase" : "6", "taskId": "3"},
-        { "passwordMinUpperCase" : "2", "taskId": "4"},
-        { "MaximumFailedPasswordsForWipe" : "6", "taskId": "9"}
-    ],
-    "encryption": [
-         { "setEncryption" : "true", "taskId": "11"}
-    ]
-}
-```
 
 ### Password settings policies
 
@@ -195,7 +196,7 @@ There are two application deployment policies. One policy actually deploys an ap
 
 The deployment policy retains a remove_on_delete flag. If this flag is set, removal of the deployment policy will create a policy in charge of the deletion of the same application, applied to the same fleet target.
 
-Deployment and removal of application may share the samme MQTT message.
+Deployment and removal of application may share the same MQTT message.
 
 #### Example 
 
@@ -210,23 +211,6 @@ Deployment and removal of application may share the samme MQTT message.
     ]
 }
 ```
-### When the application deployment message is sent
-
-The status of the task is set to  ```sent```
-
-### When the device receives a application deployment policy
-
-The agent sends the following MQTT message to its topic ```<serial>/Status/Install```:
-```json
-{
-    "ack": [
-        {"name": "org.fdroid.fdroid"},
-        {"name": "com.domain.application"}
-    ]
-}
-```
-
-The status of the task is set to ```received```
 
 ##### One application removal policies is applied to a fleet target
 
@@ -308,11 +292,23 @@ The status of the task is set to ```received```
 
 ### Device access policies
 
+#### Lock a device
+
+To lock a device as soon as possible
+
 ```json
 {
-    "lock": [
-        { "locknow" : "true|false", "taskId": "28"}
-    ]
+    "lock": "now"
+}
+```
+
+#### Unlock a device
+
+To unlock a device
+
+```json
+{
+    "lock": "unlock"
 }
 ```
 
@@ -323,6 +319,18 @@ The status of the task is set to ```received```
     ]
 }
 ```
+
+#### Wipe a device
+
+Sub topic ```/Command/Wipe```
+
+```json
+{
+    "wipe" : "now"
+}
+```
+
+QoS of the message = 2
 
 ### Connectivity policies
 
@@ -395,7 +403,8 @@ Sub topic ```/Status/Task```
 The status value may be any string up to 255 chars except the reserved statuses (see below). The status should be a short string. In the future, statuses will be mormalized.
 
 Reserved statuses:
-* queued
+* queued (when a task is created, this value is used to initialize the task status)
+* pushed (when a message is sent by the backend, this value is used to update the status)
 
 
 # Sources
