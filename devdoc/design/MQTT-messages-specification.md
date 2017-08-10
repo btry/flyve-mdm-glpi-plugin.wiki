@@ -376,6 +376,27 @@ Sub topic ```/FlyvemdmManifest/Status/Version```
 }
 ```
 
+## Task status
+
+This subtopic is used by agents to feedback the progress of a policy deployment. The message may contain several statuses as described below. This is not mandatory. 
+
+Sub topic ```/Status/Task```
+
+```json
+{
+    "updateStatus": [
+        {"taskId": "12", "status": "in progress"},
+        {"taskId": "14", "status": "download"},
+        {"taskId": "15", "status": "done"},
+    ]
+}
+```
+
+The status value may be any string up to 255 chars except the reserved statuses (see below). The status should be a short string. In the future, statuses will be mormalized.
+
+Reserved statuses:
+* queued
+
 
 # Sources
 
