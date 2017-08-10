@@ -162,7 +162,7 @@ return HTML input to set policy value
 
 ### showValue
 
-    mixed PluginFlyvemdmPolicyInterface::showValue(\PluginFlyvemdmFleet_Policy $fleet_policy)
+    mixed PluginFlyvemdmPolicyInterface::showValue(\PluginFlyvemdmTask $task)
 
 return policy value for display
 
@@ -173,7 +173,7 @@ return policy value for display
 
 
 #### Arguments
-* $fleet_policy **[PluginFlyvemdmFleet_Policy](PluginFlyvemdmFleet_Policy)**
+* $task **[PluginFlyvemdmTask](PluginFlyvemdmTask)**
 
 
 
@@ -326,5 +326,22 @@ Does nothing by default, override if needed
 
 #### Arguments
 * $input **array**
+
+
+
+### filterStatus
+
+    mixed PluginFlyvemdmPolicyBase::filterStatus(string $status)
+
+get a status from a device and filters it to update a task
+
+
+
+* Visibility: **public**
+* This method is defined by [PluginFlyvemdmPolicyBase](PluginFlyvemdmPolicyBase)
+
+
+#### Arguments
+* $status **string**
 
 

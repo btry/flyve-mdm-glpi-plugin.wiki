@@ -191,7 +191,20 @@ Give all rights on the plugin to the profile of the current user
 
     mixed PluginFlyvemdmInstaller::createGuestProfileAccess()
 
+Create a profile for guest users
 
+
+
+* Visibility: **protected**
+
+
+
+
+### createAgentProfileAccess
+
+    mixed PluginFlyvemdmInstaller::createAgentProfileAccess()
+
+Create a profile for agent user accounts
 
 
 
@@ -241,9 +254,9 @@ Create policies in DB
 
 ### upgrade
 
-    mixed PluginFlyvemdmInstaller::upgrade($fromVersion)
+    mixed PluginFlyvemdmInstaller::upgrade(string $fromVersion)
 
-
+Upgrade the plugin to the current code version
 
 
 
@@ -251,15 +264,15 @@ Create policies in DB
 
 
 #### Arguments
-* $fromVersion **mixed**
+* $fromVersion **string**
 
 
 
 ### upgradeOneStep
 
-    mixed PluginFlyvemdmInstaller::upgradeOneStep($toVersion)
+    mixed PluginFlyvemdmInstaller::upgradeOneStep(string $toVersion)
 
-
+Proceed to upgrade of the plugin to the given version
 
 
 
@@ -267,7 +280,7 @@ Create policies in DB
 
 
 #### Arguments
-* $toVersion **mixed**
+* $toVersion **string**
 
 
 
@@ -286,7 +299,7 @@ Create policies in DB
 
 ### startsWith
 
-    mixed PluginFlyvemdmInstaller::startsWith(\unknown $haystack, \unknown $needle)
+    mixed PluginFlyvemdmInstaller::startsWith(string $haystack, string $needle)
 
 http://stackoverflow.com/questions/834303/startswith-and-endswith-functions-in-php
 
@@ -296,14 +309,14 @@ http://stackoverflow.com/questions/834303/startswith-and-endswith-functions-in-p
 
 
 #### Arguments
-* $haystack **unknown**
-* $needle **unknown**
+* $haystack **string**
+* $needle **string**
 
 
 
 ### endsWith
 
-    mixed PluginFlyvemdmInstaller::endsWith(\unknown $haystack, \unknown $needle)
+    mixed PluginFlyvemdmInstaller::endsWith(string $haystack, string $needle)
 
 http://stackoverflow.com/questions/834303/startswith-and-endswith-functions-in-php
 
@@ -313,8 +326,8 @@ http://stackoverflow.com/questions/834303/startswith-and-endswith-functions-in-p
 
 
 #### Arguments
-* $haystack **unknown**
-* $needle **unknown**
+* $haystack **string**
+* $needle **string**
 
 
 
@@ -362,7 +375,7 @@ Generate default configuration for the plugin
 
 ### createBackendMqttUser
 
-    mixed PluginFlyvemdmInstaller::createBackendMqttUser(\unknown $MdmMqttUser, \unknown $MdmMqttPassword)
+    mixed PluginFlyvemdmInstaller::createBackendMqttUser(string $MdmMqttUser, string $MdmMqttPassword)
 
 Create MQTT user for the backend and save credentials
 
@@ -372,8 +385,8 @@ Create MQTT user for the backend and save credentials
 
 
 #### Arguments
-* $MdmMqttUser **unknown**
-* $MdmMqttPassword **unknown**
+* $MdmMqttUser **string**
+* $MdmMqttPassword **string**
 
 
 

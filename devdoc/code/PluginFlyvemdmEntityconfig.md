@@ -40,6 +40,22 @@ Constants
 
 
 
+### CONFIG_DEFINED
+
+    const CONFIG_DEFINED = -3
+
+
+
+
+
+### CONFIG_PARENT
+
+    const CONFIG_PARENT = -2
+
+
+
+
+
 Properties
 ----------
 

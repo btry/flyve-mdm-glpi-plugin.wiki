@@ -207,7 +207,7 @@ return HTML input to set policy value
 
 ### showValue
 
-    mixed PluginFlyvemdmPolicyInterface::showValue(\PluginFlyvemdmFleet_Policy $fleet_policy)
+    mixed PluginFlyvemdmPolicyInterface::showValue(\PluginFlyvemdmTask $task)
 
 return policy value for display
 
@@ -217,7 +217,7 @@ return policy value for display
 
 
 #### Arguments
-* $fleet_policy **[PluginFlyvemdmFleet_Policy](PluginFlyvemdmFleet_Policy)**
+* $task **[PluginFlyvemdmTask](PluginFlyvemdmTask)**
 
 
 

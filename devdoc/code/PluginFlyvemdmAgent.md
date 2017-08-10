@@ -131,9 +131,9 @@ Localized name of the type
 
 ### getMenuPicture
 
-    mixed PluginFlyvemdmAgent::getMenuPicture()
+    string PluginFlyvemdmAgent::getMenuPicture()
 
-
+Return the picture file for the menu
 
 
 
@@ -230,7 +230,7 @@ Show form for edition
 
 ### showDangerZone
 
-    \Nothing PluginFlyvemdmAgent::showDangerZone(\PluginFlyvemdmAgent $item)
+    void PluginFlyvemdmAgent::showDangerZone(\PluginFlyvemdmAgent $item)
 
 Print the computer's operating system form
 
@@ -291,6 +291,19 @@ Send a wipe command to the agent
 ### sendLockQuery
 
     mixed PluginFlyvemdmAgent::sendLockQuery()
+
+Send a lock command to the agent
+
+
+
+* Visibility: **protected**
+
+
+
+
+### sendUnlockQuery
+
+    mixed PluginFlyvemdmAgent::sendUnlockQuery()
 
 Send a lock command to the agent
 
@@ -388,7 +401,7 @@ Maybe used to add another check for deletion
 
 ### post_updateItem
 
-    \nothing PluginFlyvemdmAgent::post_updateItem($history)
+    void PluginFlyvemdmAgent::post_updateItem(integer $history)
 
 Actions done after the UPDATE of the item in the database
 
@@ -398,13 +411,13 @@ Actions done after the UPDATE of the item in the database
 
 
 #### Arguments
-* $history **mixed** - &lt;p&gt;store changes history ? (default 1)&lt;/p&gt;
+* $history **integer** - &lt;p&gt;store changes history ? (default 1)&lt;/p&gt;
 
 
 
 ### post_restoreItem
 
-    \nothing PluginFlyvemdmAgent::post_restoreItem()
+    void PluginFlyvemdmAgent::post_restoreItem()
 
 Actions done after the restore of the item
 
@@ -616,7 +629,7 @@ Send an geolocation request to the agent
 
 ### pollGeolocationAnswer
 
-    boolean PluginFlyvemdmAgent::pollGeolocationAnswer(\unknown $lastPosition, string $errorMessage)
+    boolean PluginFlyvemdmAgent::pollGeolocationAnswer(array $lastPosition, string $errorMessage)
 
 Polls in the DB for a new geolocation entry with ID higher than the given one
 Timeouts if no new entry after a few seconds
@@ -627,7 +640,7 @@ Timeouts if no new entry after a few seconds
 
 
 #### Arguments
-* $lastPosition **unknown**
+* $lastPosition **array**
 * $errorMessage **string** - &lt;p&gt;the error message to return to the caller&lt;/p&gt;
 
 
@@ -645,11 +658,37 @@ Send an inventory request to the device
 
 
 
+### pollInventoryAnswer
+
+    mixed PluginFlyvemdmAgent::pollInventoryAnswer()
+
+
+
+
+
+* Visibility: **protected**
+
+
+
+
 ### sendPingQuery
 
     boolean PluginFlyvemdmAgent::sendPingQuery()
 
 Sends a message on the subtopic dedicated to ping requests
+
+
+
+* Visibility: **protected**
+
+
+
+
+### pollPingAnswer
+
+    mixed PluginFlyvemdmAgent::pollPingAnswer()
+
+
 
 
 
@@ -775,7 +814,7 @@ Creates virtual fields with enrollment data
 
 ### filterMessages
 
-    mixed PluginFlyvemdmAgent::filterMessages(\unknown $error)
+    mixed PluginFlyvemdmAgent::filterMessages(string $error)
 
 If debug node is disabled, disable detailed error messages
 
@@ -785,7 +824,7 @@ If debug node is disabled, disable detailed error messages
 
 
 #### Arguments
-* $error **unknown**
+* $error **string**
 
 
 
@@ -806,9 +845,9 @@ If debug node is disabled, disable detailed error messages
 
 
 
-### changeFleet
+### changeMqttAcl
 
-    mixed PluginFlyvemdmAgent::changeFleet(\PluginFlyvemdmFleet $old, \PluginFlyvemdmFleet $new)
+    mixed PluginFlyvemdmAgent::changeMqttAcl(\PluginFlyvemdmFleet $old, \PluginFlyvemdmFleet $new)
 
 Update settings related to fleet change
 
@@ -861,6 +900,22 @@ Send a MQTT message
     mixed PluginFlyvemdmAgent::hook_entity_purge(\CommonDBTM $item)
 
 purge agents in the entity being purged
+
+
+
+* Visibility: **public**
+
+
+#### Arguments
+* $item **CommonDBTM**
+
+
+
+### hook_computer_purge
+
+    mixed PluginFlyvemdmAgent::hook_computer_purge(\CommonDBTM $item)
+
+
 
 
 

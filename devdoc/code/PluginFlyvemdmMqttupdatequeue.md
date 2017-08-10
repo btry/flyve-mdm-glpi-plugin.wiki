@@ -103,7 +103,7 @@ get Cron description parameter for this class
 
 ### cronUpdateTopics
 
-    \interger PluginFlyvemdmMqttupdatequeue::cronUpdateTopics($task)
+    \interger PluginFlyvemdmMqttupdatequeue::cronUpdateTopics($cronTask)
 
 Update MQTT topics in the update queue
 
@@ -114,6 +114,6 @@ Update MQTT topics in the update queue
 
 
 #### Arguments
-* $task **mixed** - &lt;p&gt;Object of CronTask class for log / stat&lt;/p&gt;
+* $cronTask **mixed**
 
 

@@ -107,9 +107,9 @@ Methods
 
 ### publishManifest
 
-    mixed PluginFlyvemdmMqtthandler::publishManifest($mqtt)
+    mixed PluginFlyvemdmMqtthandler::publishManifest(\unknown $mqtt)
 
-
+Maintains a MQTT topic to publish the current version of the backend
 
 
 
@@ -117,7 +117,7 @@ Methods
 
 
 #### Arguments
-* $mqtt **mixed**
+* $mqtt **unknown**
 
 
 
@@ -236,9 +236,9 @@ Update the version of an agent
 
 
 
-### saveInstallationFeedback
+### saveGeolocationPosition
 
-    mixed PluginFlyvemdmMqtthandler::saveInstallationFeedback($topic, $message)
+    mixed PluginFlyvemdmMqtthandler::saveGeolocationPosition($topic, $message)
 
 
 
@@ -253,11 +253,11 @@ Update the version of an agent
 
 
 
-### saveGeolocationPosition
+### updateTaskStatus
 
-    mixed PluginFlyvemdmMqtthandler::saveGeolocationPosition($topic, $message)
+    mixed PluginFlyvemdmMqtthandler::updateTaskStatus(string $topic, $message)
 
-
+Update the status of a task from a notification sent by a device
 
 
 
@@ -265,7 +265,24 @@ Update the version of an agent
 
 
 #### Arguments
-* $topic **mixed**
+* $topic **string**
+* $message **mixed**
+
+
+
+### updateOnlineStatus
+
+    mixed PluginFlyvemdmMqtthandler::updateOnlineStatus(string $topic, $message)
+
+Update the status of a task from a notification sent by a device
+
+
+
+* Visibility: **protected**
+
+
+#### Arguments
+* $topic **string**
 * $message **mixed**
 
 
