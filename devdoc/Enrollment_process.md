@@ -12,7 +12,7 @@ After the enollment the agent must connect to the MQTT broker. The serial of the
 
 ### Content in the QR code and deeplink
 
-The QR code and the deeplink contains some semicolon separated fields like a CSV format:
+The QR code and the deeplink contains some base64 encoded semicolon separated fields like a CSV format:
 
 - the URL of the backend for REST API requests
 - a user API token belonging to a human user account
@@ -28,7 +28,7 @@ The URL of the backend is the base for requests built by the client, which must 
 https://github.com/glpi-project/glpi/blob/master/apirest.md
 
 ```
-http://api.domain.com/;45erjbudklq5865sdkjhjks;lkhjfkgsdf546634s;company's helpdesk;033123456789;https://support.company.com;support@company.com
+http://api.domain.com/aHR0cDovL2FwaS5kb21haW4uY29tLzs0NWVyamJ1ZGtscTU4NjVzZGtqaGprcztsa2hqZmtnc2RmNTQ2NjM0cztjb21wYW55J3MgaGVscGRlc2s7MDMzMTIzNDU2Nzg5O2h0dHBzOi8vc3VwcG9ydC5jb21wYW55LmNvbTtzdXBwb3J0QGNvbXBhbnkuY29t
 ```
 
 ### Obtaining a session token
