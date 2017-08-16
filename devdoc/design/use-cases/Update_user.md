@@ -1,6 +1,8 @@
 # Update user
 
-Te agent may update user informations like phone number, emails, name.
+This works only when a user has UDATE right on users. a guest profile cannot update himself from the API currently (see https://github.com/glpi-project/glpi/issues/2568)
+
+The agent may update user informations like phone number, emails, name.
 
 This can be done with the endpoint ```User```. Only fields requiring an update should be specified. 
 
