@@ -87,7 +87,7 @@ The database model makes a device is assigned to one and only one fleet. However
 
 Sub topic ```/Command/Subscribe```
 
-```
+```json
 {
     "subscribe" : [
         {"topic": "topic_1"},
@@ -138,7 +138,7 @@ Sub topic ```Status/Geolocation```
 Sub topic ```Command/Unenroll```
 
 ```json
- {
+{
     "unenroll": "Now"
 }
  ```
@@ -147,7 +147,11 @@ Expected answer
 
 Subtopic ```Status/Unenroll```
 
-```{"unenroll": "unenrolled"}```
+```json
+{
+    "unenroll": "unenrolled"
+}
+```
 
 ### Password settings policies
 
@@ -312,7 +316,7 @@ To unlock a device
 }
 ```
 
-```
+```json
 {
     "encryption": [
         { "storageEncryption" : "true|false", "taskId": "27"}
