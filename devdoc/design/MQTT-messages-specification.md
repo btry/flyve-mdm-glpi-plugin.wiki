@@ -151,7 +151,7 @@ Subtopic ```Status/Unenroll```
 
 ### Password settings policies
 
-Policies are sent to the subtopic ```Command/<PolicyGroup>```. PolicyGroup is meant to group in a single MQTT message all policies which belong to this group. If a single policy of the group must be updated, all other policies of the same group will be updated too, no matter their value did not change. If some policies in the group are not set for a fleet they will b e sent with a default value and without a taskId
+Policies are sent to the subtopic ```<PolicyGroup>``` of a fleet's topic . PolicyGroup is meant to group in a single MQTT message all policies which belong to this group. If a single policy of the group must be updated, all other policies of the same group will be updated too, no matter their value did not change. If some policies in the group are not set for a fleet they will b e sent with a default value and without a taskId
 
 ```json
 {
