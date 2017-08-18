@@ -138,10 +138,21 @@ Payload
     "csr": "",
     "firstname": "my first name",
     "lastname": "my lastname",
-    "version": "0.99.0"
+    "version": "0.99.0",
+    "type": "android"
   }
 }
 ```
+
+* _email: email address of the invited user
+* _invitation_token: invitation token foundin  the invitation message
+* _serial: serial number of the device (serial or uuid required, both is better)
+* _uuid: UUID of the device (serial or uuid required, both is better)
+* csr: certificate signing request (not implemented yet)
+* firstname: first name of the user (optional)
+* lastname: lastname of the user (optional)
+* version: version of the MDM agent
+* type: type of MDM used (must be one of the MDM types supported by the backend)  
 
 Note: csr is a certificate signing request : not fully implemented for now.
 
