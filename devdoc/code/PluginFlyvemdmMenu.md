@@ -46,9 +46,9 @@ Methods
 
 ### getMenuName
 
-    mixed PluginFlyvemdmMenu::getMenuName()
+    string PluginFlyvemdmMenu::getMenuName()
 
-
+Displays the menu name
 
 
 
@@ -101,9 +101,9 @@ Display the menu
 
 ### getMenuContent
 
-    mixed PluginFlyvemdmMenu::getMenuContent()
+    array PluginFlyvemdmMenu::getMenuContent()
 
-
+Gets the menu content
 
 
 

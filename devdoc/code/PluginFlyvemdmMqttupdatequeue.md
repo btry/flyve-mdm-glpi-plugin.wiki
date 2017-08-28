@@ -36,9 +36,9 @@ Methods
 
 ### prepareInputForAdd
 
-    mixed PluginFlyvemdmMqttupdatequeue::prepareInputForAdd($input)
+    array PluginFlyvemdmMqttupdatequeue::prepareInputForAdd(array $input)
 
-
+Prepares datas before adding the item
 
 
 
@@ -46,15 +46,15 @@ Methods
 
 
 #### Arguments
-* $input **mixed**
+* $input **array**
 
 
 
 ### setDelay
 
-    mixed PluginFlyvemdmMqttupdatequeue::setDelay($delay)
+    mixed PluginFlyvemdmMqttupdatequeue::setDelay(mixed $delay)
 
-
+Sets the delay
 
 
 
@@ -69,9 +69,9 @@ Methods
 
 ### getTypeName
 
-    mixed PluginFlyvemdmMqttupdatequeue::getTypeName($count)
+    mixed PluginFlyvemdmMqttupdatequeue::getTypeName(integer $count)
 
-
+Returns the name of the type
 
 
 
@@ -80,7 +80,7 @@ Methods
 
 
 #### Arguments
-* $count **mixed**
+* $count **integer**
 
 
 

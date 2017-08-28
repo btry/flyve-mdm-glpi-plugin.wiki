@@ -166,9 +166,9 @@ Localized name of the type
 
 ### prepareInputForUpdate
 
-    mixed PluginFlyvemdmGeolocation::prepareInputForUpdate($input)
+    array|false PluginFlyvemdmGeolocation::prepareInputForUpdate(array $input)
 
-
+Prepare data before update
 
 
 
@@ -176,7 +176,7 @@ Localized name of the type
 
 
 #### Arguments
-* $input **mixed**
+* $input **array**
 
 
 
@@ -210,9 +210,9 @@ Localized name of the type
 
 ### showForAgent
 
-    mixed PluginFlyvemdmGeolocation::showForAgent(\CommonDBTM $item)
+    string PluginFlyvemdmGeolocation::showForAgent(\CommonDBTM $item)
 
-
+Dislay the agents according the datetime
 
 
 
@@ -242,7 +242,7 @@ Localized name of the type
 
     mixed PluginFlyvemdmGeolocation::hook_computer_purge(\CommonDBTM $item)
 
-
+Deletes the geolocation related with the computer
 
 
 

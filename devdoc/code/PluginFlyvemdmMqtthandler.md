@@ -93,9 +93,9 @@ Methods
 
 ### getInstance
 
-    mixed PluginFlyvemdmMqtthandler::getInstance()
+    \the PluginFlyvemdmMqtthandler::getInstance()
 
-
+Get the instance of the PluginFlyvemdmMqtthandler
 
 
 
@@ -176,7 +176,7 @@ Update the version of an agent
 
     mixed PluginFlyvemdmMqtthandler::publishFlyveManifest()
 
-
+Publishes the current version of Flyve
 
 
 
@@ -187,9 +187,9 @@ Update the version of an agent
 
 ### updateInventory
 
-    mixed PluginFlyvemdmMqtthandler::updateInventory($topic, $message)
+    mixed PluginFlyvemdmMqtthandler::updateInventory(string $topic, string $message)
 
-
+Updates the inventory
 
 
 
@@ -197,33 +197,33 @@ Update the version of an agent
 
 
 #### Arguments
-* $topic **mixed**
-* $message **mixed**
+* $topic **string**
+* $message **string**
 
 
 
 ### updateLastContact
 
-    mixed PluginFlyvemdmMqtthandler::updateLastContact($topic, $message)
+    mixed PluginFlyvemdmMqtthandler::updateLastContact(string $topic, string $message)
 
+Updates the last contact of the agent
 
-
-
+The data to update is a datetime
 
 * Visibility: **protected**
 
 
 #### Arguments
-* $topic **mixed**
-* $message **mixed**
+* $topic **string**
+* $message **string**
 
 
 
 ### deleteAgent
 
-    mixed PluginFlyvemdmMqtthandler::deleteAgent($topic, $message)
+    mixed PluginFlyvemdmMqtthandler::deleteAgent(string $topic, string $message)
 
-
+Deletes the agent
 
 
 
@@ -231,16 +231,16 @@ Update the version of an agent
 
 
 #### Arguments
-* $topic **mixed**
-* $message **mixed**
+* $topic **string**
+* $message **string**
 
 
 
 ### saveGeolocationPosition
 
-    mixed PluginFlyvemdmMqtthandler::saveGeolocationPosition($topic, $message)
+    mixed PluginFlyvemdmMqtthandler::saveGeolocationPosition(string $topic, string $message)
 
-
+Saves geolocation position
 
 
 
@@ -248,8 +248,8 @@ Update the version of an agent
 
 
 #### Arguments
-* $topic **mixed**
-* $message **mixed**
+* $topic **string**
+* $message **string**
 
 
 

@@ -22,9 +22,9 @@ Methods
 
 ### showInvitationsGraph
 
-    mixed PluginFlyvemdmGraph::showInvitationsGraph()
+    string PluginFlyvemdmGraph::showInvitationsGraph()
 
-
+Displays the graphic of the invitations
 
 
 
@@ -35,9 +35,9 @@ Methods
 
 ### showDevicesPerOSVersion
 
-    mixed PluginFlyvemdmGraph::showDevicesPerOSVersion()
+    string PluginFlyvemdmGraph::showDevicesPerOSVersion()
 
-
+Display the devices per operating system version
 
 
 

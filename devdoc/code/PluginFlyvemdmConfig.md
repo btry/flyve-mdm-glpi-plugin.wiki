@@ -134,9 +134,9 @@ Hook for config validation before update
 
 ### undiscloseConfigValue
 
-    mixed PluginFlyvemdmConfig::undiscloseConfigValue($fields)
+    array PluginFlyvemdmConfig::undiscloseConfigValue(array $fields)
 
-
+Remove the value from sensitive configuration entry
 
 
 
@@ -145,6 +145,6 @@ Hook for config validation before update
 
 
 #### Arguments
-* $fields **mixed**
+* $fields **array**
 
 

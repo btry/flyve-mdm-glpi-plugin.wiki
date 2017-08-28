@@ -57,9 +57,9 @@ Methods
 
 ### getEnumInvitationStatus
 
-    mixed PluginFlyvemdmInvitation::getEnumInvitationStatus()
+    array PluginFlyvemdmInvitation::getEnumInvitationStatus()
 
-
+Gets the status of the invitations
 
 
 
@@ -87,9 +87,9 @@ Localized name of the type
 
 ### getMenuPicture
 
-    mixed PluginFlyvemdmInvitation::getMenuPicture()
+    string PluginFlyvemdmInvitation::getMenuPicture()
 
-
+Returns the picture file for the menu
 
 
 
@@ -117,9 +117,9 @@ Localized name of the type
 
 ### prepareInputForAdd
 
-    mixed PluginFlyvemdmInvitation::prepareInputForAdd($input)
+    array|false PluginFlyvemdmInvitation::prepareInputForAdd(array $input)
 
-
+Prepare input datas for adding the item
 
 
 
@@ -127,7 +127,7 @@ Localized name of the type
 
 
 #### Arguments
-* $input **mixed**
+* $input **array**
 
 
 
@@ -149,9 +149,9 @@ Localized name of the type
 
 ### getFromDBByToken
 
-    mixed PluginFlyvemdmInvitation::getFromDBByToken($token)
+    boolean PluginFlyvemdmInvitation::getFromDBByToken(string $token)
 
-
+Finds the invitation that matches the token given in argument
 
 
 
@@ -159,15 +159,15 @@ Localized name of the type
 
 
 #### Arguments
-* $token **mixed**
+* $token **string**
 
 
 
 ### setInvitationToken
 
-    mixed PluginFlyvemdmInvitation::setInvitationToken()
+    string PluginFlyvemdmInvitation::setInvitationToken()
 
-
+Generates the Invitation Token
 
 
 
@@ -270,7 +270,7 @@ get the enrollment URL of the agent
 
     mixed PluginFlyvemdmInvitation::sendInvitation()
 
-
+Sends an invitation
 
 
 
@@ -296,7 +296,7 @@ get the enrollment URL of the agent
 
     mixed PluginFlyvemdmInvitation::hook_entity_purge(\CommonDBTM $item)
 
-
+Deletes the invitation related to the entity being purged
 
 
 
@@ -327,9 +327,9 @@ Show form for edition
 
 ### showMassiveActionInviteUser
 
-    mixed PluginFlyvemdmInvitation::showMassiveActionInviteUser()
+    string PluginFlyvemdmInvitation::showMassiveActionInviteUser()
 
-
+Display the massive actions related to the invitation of the user
 
 
 
@@ -359,7 +359,7 @@ Show form for edition
 
     mixed PluginFlyvemdmInvitation::processMassiveActionsForOneItemtype(\MassiveAction $ma, \CommonDBTM $item, array $ids)
 
-
+Executes the code to process the massive actions
 
 
 

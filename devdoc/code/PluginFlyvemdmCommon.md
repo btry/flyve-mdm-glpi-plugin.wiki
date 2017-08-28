@@ -31,9 +31,9 @@ Methods
 
 ### convertToGiB
 
-    mixed PluginFlyvemdmCommon::convertToGiB($size)
+    string PluginFlyvemdmCommon::convertToGiB(\numeric $size)
 
-
+Convert int size to GiB
 
 
 
@@ -42,15 +42,15 @@ Methods
 
 
 #### Arguments
-* $size **mixed**
+* $size **numeric**
 
 
 
 ### getMassiveActions
 
-    mixed PluginFlyvemdmCommon::getMassiveActions($massiveactionparams)
+    string PluginFlyvemdmCommon::getMassiveActions(array $massiveactionparams)
 
-
+Display massive actions
 
 
 
@@ -59,6 +59,6 @@ Methods
 
 
 #### Arguments
-* $massiveactionparams **mixed**
+* $massiveactionparams **array**
 
 

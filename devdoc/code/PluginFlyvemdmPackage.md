@@ -75,9 +75,9 @@ Localized name of the type
 
 ### getMenuPicture
 
-    mixed PluginFlyvemdmPackage::getMenuPicture()
+    string PluginFlyvemdmPackage::getMenuPicture()
 
-
+Returns the picture file for the menu
 
 
 
@@ -223,7 +223,7 @@ Gets the maximum file size allowed for uploads from PHP configuration
 
     mixed PluginFlyvemdmPackage::post_getFromDB()
 
-
+Actions done after the getFromDB function
 
 
 
@@ -320,7 +320,7 @@ Get the download URL for the application
 
     mixed PluginFlyvemdmPackage::sendFile()
 
-
+Sends a file
 
 
 
@@ -333,7 +333,7 @@ Get the download URL for the application
 
     mixed PluginFlyvemdmPackage::hook_entity_purge(\CommonDBTM $item)
 
-
+Deletes the packages related to the entity
 
 
 

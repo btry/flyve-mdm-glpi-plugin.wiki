@@ -23,7 +23,7 @@ Methods
 
     mixed PluginFlyvemdmNotifiable::getTopic()
 
-
+Gets the topic related to the notifiable
 
 
 

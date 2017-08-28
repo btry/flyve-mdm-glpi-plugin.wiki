@@ -48,7 +48,7 @@ Methods
 
     mixed PluginFlyvemdmProfile::purgeProfiles(\Profile $prof)
 
-
+Deletes the profiles
 
 
 

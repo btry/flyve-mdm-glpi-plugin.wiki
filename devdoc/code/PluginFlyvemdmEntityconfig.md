@@ -89,9 +89,9 @@ Methods
 
 ### getTypeName
 
-    mixed PluginFlyvemdmEntityconfig::getTypeName($nb)
+    mixed PluginFlyvemdmEntityconfig::getTypeName(integer $nb)
 
-
+Returns the name of the type
 
 
 
@@ -100,7 +100,7 @@ Methods
 
 
 #### Arguments
-* $nb **mixed**
+* $nb **integer**
 
 
 
@@ -122,7 +122,7 @@ Methods
 
     mixed PluginFlyvemdmEntityconfig::post_getFromDB()
 
-
+Actions done after the getFromDB function
 
 
 
@@ -165,9 +165,9 @@ Methods
 
 ### sanitizeTokenLifeTime
 
-    mixed PluginFlyvemdmEntityconfig::sanitizeTokenLifeTime($input)
+    array|false PluginFlyvemdmEntityconfig::sanitizeTokenLifeTime(string $input)
 
-
+Sanitizes the token life time of the agent
 
 
 
@@ -175,7 +175,7 @@ Methods
 
 
 #### Arguments
-* $input **mixed**
+* $input **string**
 
 
 
@@ -226,9 +226,9 @@ Generate a displayable token for enrollment
 
 ### getFromDBOrCreate
 
-    mixed PluginFlyvemdmEntityconfig::getFromDBOrCreate($ID)
+    boolean PluginFlyvemdmEntityconfig::getFromDBOrCreate(string $ID)
 
-
+Retrieve the entity or create it
 
 
 
@@ -236,15 +236,15 @@ Generate a displayable token for enrollment
 
 
 #### Arguments
-* $ID **mixed**
+* $ID **string**
 
 
 
 ### getTabNameForItem
 
-    mixed PluginFlyvemdmEntityconfig::getTabNameForItem(\CommonGLPI $item, $withtemplate)
+    array PluginFlyvemdmEntityconfig::getTabNameForItem(\CommonGLPI $item, \numeric $withtemplate)
 
-
+Gets the tabs name
 
 
 
@@ -253,7 +253,7 @@ Generate a displayable token for enrollment
 
 #### Arguments
 * $item **CommonGLPI**
-* $withtemplate **mixed**
+* $withtemplate **numeric**
 
 
 
@@ -279,9 +279,9 @@ Retrieve data of current entity or parent entity
 
 ### displayTabContentForItem
 
-    mixed PluginFlyvemdmEntityconfig::displayTabContentForItem(\CommonGLPI $item, $tabnum, $withtemplate)
+    mixed PluginFlyvemdmEntityconfig::displayTabContentForItem(\CommonGLPI $item, integer $tabnum, integer $withtemplate)
 
-
+Shows the tab content
 
 
 
@@ -291,8 +291,8 @@ Retrieve data of current entity or parent entity
 
 #### Arguments
 * $item **CommonGLPI**
-* $tabnum **mixed**
-* $withtemplate **mixed**
+* $tabnum **integer**
+* $withtemplate **integer**
 
 
 
@@ -317,7 +317,7 @@ is the parameter ID must be considered as new one ?
 
     mixed PluginFlyvemdmEntityconfig::showFormForEntity(\Entity $item)
 
-
+Displays form
 
 
 

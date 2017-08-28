@@ -109,9 +109,9 @@ Localized name of the type
 
 ### getMenuPicture
 
-    mixed PluginFlyvemdmFleet::getMenuPicture()
+    string PluginFlyvemdmFleet::getMenuPicture()
 
-
+Returns the picture file for the menu
 
 
 
@@ -217,7 +217,7 @@ Maybe used to add another check for deletion
 
     mixed PluginFlyvemdmNotifiable::getTopic()
 
-
+Gets the topic related to the notifiable
 
 
 

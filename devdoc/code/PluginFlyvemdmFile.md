@@ -75,9 +75,9 @@ Localized name of the type
 
 ### getMenuPicture
 
-    mixed PluginFlyvemdmFile::getMenuPicture()
+    string PluginFlyvemdmFile::getMenuPicture()
 
-
+Returns the picture file for the menu
 
 
 
@@ -224,7 +224,7 @@ Create a directory
 
     mixed PluginFlyvemdmFile::post_getFromDB()
 
-
+Actions done after the getFromFB function
 
 
 
@@ -266,7 +266,7 @@ Create a directory
 
     mixed PluginFlyvemdmFile::sendFile()
 
-
+Sends a file
 
 
 
@@ -279,7 +279,7 @@ Create a directory
 
     mixed PluginFlyvemdmFile::hook_entity_purge(\CommonDBTM $item)
 
-
+Deletes files related to the entity being purged
 
 
 

@@ -247,9 +247,9 @@ Print the computer's operating system form
 
 ### showForFleet
 
-    mixed PluginFlyvemdmAgent::showForFleet(\PluginFlyvemdmFleet $item)
+    string PluginFlyvemdmAgent::showForFleet(\PluginFlyvemdmFleet $item)
 
-
+Display the agents according the fleet
 
 
 
@@ -432,7 +432,7 @@ Actions done after the restore of the item
 
     mixed PluginFlyvemdmAgent::post_purgeItem()
 
-
+Actions done after the purge of an item
 
 
 
@@ -512,7 +512,7 @@ Send to an agent an up to date list of MQTT topics it must subscribe
 
     mixed PluginFlyvemdmNotifiable::getTopic()
 
-
+Gets the topic related to the notifiable
 
 
 
@@ -660,9 +660,9 @@ Send an inventory request to the device
 
 ### pollInventoryAnswer
 
-    mixed PluginFlyvemdmAgent::pollInventoryAnswer()
+    boolean PluginFlyvemdmAgent::pollInventoryAnswer()
 
-
+Polls in the DB for the inventory of the agent
 
 
 
@@ -686,9 +686,9 @@ Sends a message on the subtopic dedicated to ping requests
 
 ### pollPingAnswer
 
-    mixed PluginFlyvemdmAgent::pollPingAnswer()
+    boolean PluginFlyvemdmAgent::pollPingAnswer()
 
-
+Polls the ping answer
 
 
 
@@ -830,9 +830,9 @@ If debug node is disabled, disable detailed error messages
 
 ### logInvitationEvent
 
-    mixed PluginFlyvemdmAgent::logInvitationEvent(\PluginFlyvemdmInvitation $invitation, $event)
+    mixed PluginFlyvemdmAgent::logInvitationEvent(\PluginFlyvemdmInvitation $invitation, string $event)
 
-
+Logs the invitations and events
 
 
 
@@ -841,7 +841,7 @@ If debug node is disabled, disable detailed error messages
 
 #### Arguments
 * $invitation **[PluginFlyvemdmInvitation](PluginFlyvemdmInvitation)**
-* $event **mixed**
+* $event **string**
 
 
 
@@ -915,7 +915,7 @@ purge agents in the entity being purged
 
     mixed PluginFlyvemdmAgent::hook_computer_purge(\CommonDBTM $item)
 
-
+Deletes agents related to the computers id
 
 
 

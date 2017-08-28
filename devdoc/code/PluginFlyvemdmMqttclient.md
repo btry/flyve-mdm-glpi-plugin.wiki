@@ -117,9 +117,9 @@ Get the unique instance of PluginFlyvemdmMqttclient
 
 ### setHandler
 
-    mixed PluginFlyvemdmMqttclient::setHandler($mqttHandler)
+    mixed PluginFlyvemdmMqttclient::setHandler(string $mqttHandler)
 
-
+Sets the MQTT handler
 
 
 
@@ -127,15 +127,15 @@ Get the unique instance of PluginFlyvemdmMqttclient
 
 
 #### Arguments
-* $mqttHandler **mixed**
+* $mqttHandler **string**
 
 
 
 ### setKeepalive
 
-    mixed PluginFlyvemdmMqttclient::setKeepalive($keepalive)
+    mixed PluginFlyvemdmMqttclient::setKeepalive(integer $keepalive)
 
-
+Sets the keep alive of the mqtt
 
 
 
@@ -143,15 +143,15 @@ Get the unique instance of PluginFlyvemdmMqttclient
 
 
 #### Arguments
-* $keepalive **mixed**
+* $keepalive **integer**
 
 
 
 ### setMaxDuration
 
-    mixed PluginFlyvemdmMqttclient::setMaxDuration($duration)
+    mixed PluginFlyvemdmMqttclient::setMaxDuration(\numeric $duration)
 
-
+Sets the maximun duration of the object
 
 
 
@@ -159,7 +159,7 @@ Get the unique instance of PluginFlyvemdmMqttclient
 
 
 #### Arguments
-* $duration **mixed**
+* $duration **numeric**
 
 
 
@@ -201,9 +201,9 @@ This method is used as a service running PHP-CLI only
 
 ### pingresp
 
-    mixed PluginFlyvemdmMqttclient::pingresp(\sskaje\mqtt\MQTT $mqtt, \sskaje\mqtt\Message\PINGRESP $pingresp_object)
+    mixed PluginFlyvemdmMqttclient::pingresp(string $mqtt, string $pingresp_object)
 
-
+Disconnects the MQTT client according to the ping response
 
 
 
@@ -211,8 +211,8 @@ This method is used as a service running PHP-CLI only
 
 
 #### Arguments
-* $mqtt **sskaje\mqtt\MQTT**
-* $pingresp_object **sskaje\mqtt\Message\PINGRESP**
+* $mqtt **string**
+* $pingresp_object **string**
 
 
 
@@ -220,7 +220,7 @@ This method is used as a service running PHP-CLI only
 
     mixed PluginFlyvemdmMqttclient::disconnect()
 
-
+Disconnects the MQTT client
 
 
 
@@ -233,7 +233,7 @@ This method is used as a service running PHP-CLI only
 
     mixed PluginFlyvemdmMqttclient::mustDisconnect()
 
-
+Sets when it must disconnect the MQTT client
 
 
 
@@ -276,9 +276,9 @@ get an instance of sskaje/mqtt/MQTT
 
 ### buildMqtt
 
-    mixed PluginFlyvemdmMqttclient::buildMqtt($socketAddress, $port, $isTls, $sslCipher)
+    mixed PluginFlyvemdmMqttclient::buildMqtt(string $socketAddress, string $port, string $isTls, string $sslCipher)
 
-
+Builds a MQTT
 
 
 
@@ -286,9 +286,9 @@ get an instance of sskaje/mqtt/MQTT
 
 
 #### Arguments
-* $socketAddress **mixed**
-* $port **mixed**
-* $isTls **mixed**
-* $sslCipher **mixed**
+* $socketAddress **string**
+* $port **string**
+* $isTls **string**
+* $sslCipher **string**
 
 
