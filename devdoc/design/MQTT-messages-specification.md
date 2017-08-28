@@ -374,7 +374,7 @@ QoS of the message = 2
 Ps1: Dans le cas où une seule application est référencée, celle-ci est exécutée automatiquement (autolaunch).
 Ps2: Dans le cas d'une liste d'applications, celles_ci sont affichées sur un bureau.
 
-# MQTT messages sent by a device
+# MQTT messages sent by a device
 
 ## FlyveMDM version manifest
 
@@ -404,7 +404,7 @@ Sub topic ```/Status/Task```
 }
 ```
 
-The status value may be any string up to 255 chars except the reserved statuses (see below). The status should be a short string. In the future, statuses will be mormalized.
+The status value may be any string up to 255 chars except the reserved statuses (see below). The status should be a short string. In the future, statuses will be normalized.
 
 Reserved statuses:
 * queued (when a task is created, this value is used to initialize the task status)
