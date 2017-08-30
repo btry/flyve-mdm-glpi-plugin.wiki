@@ -168,7 +168,7 @@ Localized name of the type
 
     array|false PluginFlyvemdmGeolocation::prepareInputForUpdate(array $input)
 
-Prepare data before update
+Prepares data before update
 
 
 
@@ -212,7 +212,7 @@ Prepare data before update
 
     string PluginFlyvemdmGeolocation::showForAgent(\CommonDBTM $item)
 
-Dislay the agents according the datetime
+Displays the agents according the datetime
 
 
 

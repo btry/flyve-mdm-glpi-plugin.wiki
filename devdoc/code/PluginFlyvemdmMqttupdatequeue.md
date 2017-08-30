@@ -38,7 +38,7 @@ Methods
 
     array PluginFlyvemdmMqttupdatequeue::prepareInputForAdd(array $input)
 
-Prepares datas before adding the item
+Prepares data before adding the item
 
 
 
@@ -103,7 +103,7 @@ get Cron description parameter for this class
 
 ### cronUpdateTopics
 
-    \interger PluginFlyvemdmMqttupdatequeue::cronUpdateTopics($cronTask)
+    integer PluginFlyvemdmMqttupdatequeue::cronUpdateTopics($cronTask)
 
 Update MQTT topics in the update queue
 

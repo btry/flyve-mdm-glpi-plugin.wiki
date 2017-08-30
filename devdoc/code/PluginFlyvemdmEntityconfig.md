@@ -100,7 +100,7 @@ Returns the name of the type
 
 
 #### Arguments
-* $nb **integer**
+* $nb **integer** - &lt;p&gt;number of item in the type&lt;/p&gt;
 
 
 
@@ -122,7 +122,7 @@ Returns the name of the type
 
     mixed PluginFlyvemdmEntityconfig::post_getFromDB()
 
-Actions done after the getFromDB function
+Actions done after the getFromDB method
 
 
 
@@ -242,7 +242,7 @@ Retrieve the entity or create it
 
 ### getTabNameForItem
 
-    array PluginFlyvemdmEntityconfig::getTabNameForItem(\CommonGLPI $item, \numeric $withtemplate)
+    array PluginFlyvemdmEntityconfig::getTabNameForItem(\CommonGLPI $item, integer $withtemplate)
 
 Gets the tabs name
 
@@ -253,7 +253,7 @@ Gets the tabs name
 
 #### Arguments
 * $item **CommonGLPI**
-* $withtemplate **numeric**
+* $withtemplate **integer** - &lt;p&gt;if it is showed with a template (default 0)&lt;/p&gt;
 
 
 
@@ -317,7 +317,7 @@ is the parameter ID must be considered as new one ?
 
     mixed PluginFlyvemdmEntityconfig::showFormForEntity(\Entity $item)
 
-Displays form
+Displays form when the item is displayed from a related entity
 
 
 

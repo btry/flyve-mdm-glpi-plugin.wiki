@@ -24,30 +24,6 @@ Constants
 
 
 
-Properties
-----------
-
-
-### $phpMqtt
-
-    protected \unknown $phpMqtt
-
-
-
-
-
-* Visibility: **protected**
-
-
-### $beginTimestamp
-
-    protected \unknown $beginTimestamp
-
-
-
-
-
-* Visibility: **protected**
 
 
 Methods

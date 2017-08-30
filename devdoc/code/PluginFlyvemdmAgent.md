@@ -112,6 +112,20 @@ Methods
 -------
 
 
+### getEnumMdmType
+
+    mixed PluginFlyvemdmAgent::getEnumMdmType()
+
+get mdm types availables
+
+
+
+* Visibility: **public**
+* This method is **static**.
+
+
+
+
 ### getTypeName
 
     mixed PluginFlyvemdmAgent::getTypeName($nb)
@@ -832,7 +846,7 @@ If debug node is disabled, disable detailed error messages
 
     mixed PluginFlyvemdmAgent::logInvitationEvent(\PluginFlyvemdmInvitation $invitation, string $event)
 
-Logs the invitations and events
+Logs invitation events
 
 
 

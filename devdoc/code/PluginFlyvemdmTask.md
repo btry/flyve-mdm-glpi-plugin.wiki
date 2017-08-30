@@ -291,7 +291,7 @@ MQTT publish all policies applying to the fleet
 
 ### getGroupsOfAppliedPolicies
 
-    array<mixed,string> PluginFlyvemdmTask::getGroupsOfAppliedPolicies(\PluginFlyvemdmFieet $fleet)
+    array<mixed,string> PluginFlyvemdmTask::getGroupsOfAppliedPolicies(\PluginFlyvemdmFleet $fleet)
 
 get the groups of policies where at least one policy applies to a fleet
 
@@ -301,13 +301,13 @@ get the groups of policies where at least one policy applies to a fleet
 
 
 #### Arguments
-* $fleet **PluginFlyvemdmFieet**
+* $fleet **[PluginFlyvemdmFleet](PluginFlyvemdmFleet)**
 
 
 
 ### getGroupOfPolicies
 
-    mixed PluginFlyvemdmTask::getGroupOfPolicies(string $group, \PluginFlyvemdmFleet $fleet)
+    array PluginFlyvemdmTask::getGroupOfPolicies(string $group, \PluginFlyvemdmFleet $fleet)
 
 Builds a group of policies using the value of an applied policy for a fleet, and the default value of
 non applied policies of the same group

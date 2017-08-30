@@ -105,7 +105,7 @@ Returns the picture file for the menu
 
 ### getTabNameForItem
 
-    \translated|string PluginFlyvemdmPackage::getTabNameForItem(\CommonGLPI $item, \number $withtemplate)
+    string PluginFlyvemdmPackage::getTabNameForItem(\CommonGLPI $item, \number $withtemplate)
 
 Returns the tab name of this itemtype, depending on the itemtype on which it will be displayed
 If the tab shall not display then returns an empty string
@@ -223,7 +223,7 @@ Gets the maximum file size allowed for uploads from PHP configuration
 
     mixed PluginFlyvemdmPackage::post_getFromDB()
 
-Actions done after the getFromDB function
+Actions done after the getFromDB method
 
 
 
@@ -276,7 +276,7 @@ Actions done after the getFromDB function
 
 ### createEntityDirectory
 
-    mixed PluginFlyvemdmPackage::createEntityDirectory(\unknown $dir)
+    mixed PluginFlyvemdmPackage::createEntityDirectory(string $dir)
 
 Create a directory
 
@@ -286,7 +286,7 @@ Create a directory
 
 
 #### Arguments
-* $dir **unknown**
+* $dir **string**
 
 
 

@@ -77,7 +77,7 @@ Localized name of the type
 
     string PluginFlyvemdmFile::getMenuPicture()
 
-Returns the picture file for the menu
+Returns the URI to the picture file relative to the front/folder of the plugin
 
 
 
@@ -224,7 +224,7 @@ Create a directory
 
     mixed PluginFlyvemdmFile::post_getFromDB()
 
-Actions done after the getFromFB function
+Actions done after the getFromDB method
 
 
 

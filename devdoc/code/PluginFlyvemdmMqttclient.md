@@ -203,7 +203,7 @@ This method is used as a service running PHP-CLI only
 
     mixed PluginFlyvemdmMqttclient::pingresp(string $mqtt, string $pingresp_object)
 
-Disconnects the MQTT client according to the ping response
+Breaks the infinite loop implemented in the MQTT client library using the ping response event
 
 
 
@@ -244,7 +244,7 @@ Sets when it must disconnect the MQTT client
 
 ### sendTestMessage
 
-    boolean PluginFlyvemdmMqttclient::sendTestMessage(\unknown $address, \unknown $port, $isTls, $sslCipher)
+    boolean PluginFlyvemdmMqttclient::sendTestMessage(string $address, integer $port, $isTls, $sslCipher)
 
 Send a test message to the MQTT broker
 
@@ -254,8 +254,8 @@ Send a test message to the MQTT broker
 
 
 #### Arguments
-* $address **unknown**
-* $port **unknown**
+* $address **string**
+* $port **integer**
 * $isTls **mixed**
 * $sslCipher **mixed**
 
@@ -276,7 +276,7 @@ get an instance of sskaje/mqtt/MQTT
 
 ### buildMqtt
 
-    mixed PluginFlyvemdmMqttclient::buildMqtt(string $socketAddress, string $port, string $isTls, string $sslCipher)
+    mixed PluginFlyvemdmMqttclient::buildMqtt(string $socketAddress, \TCP $port, string $isTls, string $sslCipher)
 
 Builds a MQTT
 
@@ -287,7 +287,7 @@ Builds a MQTT
 
 #### Arguments
 * $socketAddress **string**
-* $port **string**
+* $port **TCP**
 * $isTls **string**
 * $sslCipher **string**
 

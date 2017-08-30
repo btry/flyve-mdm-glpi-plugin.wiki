@@ -95,7 +95,7 @@ Methods
 
     \the PluginFlyvemdmMqtthandler::getInstance()
 
-Get the instance of the PluginFlyvemdmMqtthandler
+Gets the instance of the PluginFlyvemdmMqtthandler
 
 
 
@@ -107,7 +107,7 @@ Get the instance of the PluginFlyvemdmMqtthandler
 
 ### publishManifest
 
-    mixed PluginFlyvemdmMqtthandler::publishManifest(\unknown $mqtt)
+    mixed PluginFlyvemdmMqtthandler::publishManifest(\sskaje\mqtt\MQTT $mqtt)
 
 Maintains a MQTT topic to publish the current version of the backend
 
@@ -117,7 +117,7 @@ Maintains a MQTT topic to publish the current version of the backend
 
 
 #### Arguments
-* $mqtt **unknown**
+* $mqtt **sskaje\mqtt\MQTT**
 
 
 

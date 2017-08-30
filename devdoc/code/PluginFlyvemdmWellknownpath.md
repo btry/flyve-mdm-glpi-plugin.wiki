@@ -53,7 +53,7 @@ Localized name of the type
 
 ### prepareInputForAdd
 
-    \the PluginFlyvemdmWellknownpath::prepareInputForAdd($input)
+    array PluginFlyvemdmWellknownpath::prepareInputForAdd(array $input)
 
 Prepare input datas for adding the item
 
@@ -63,13 +63,13 @@ Prepare input datas for adding the item
 
 
 #### Arguments
-* $input **mixed** - &lt;p&gt;datas used to add the item&lt;/p&gt;
+* $input **array** - &lt;p&gt;data used to add the item&lt;/p&gt;
 
 
 
 ### prepareInputForUpdate
 
-    \the PluginFlyvemdmWellknownpath::prepareInputForUpdate($input)
+    array PluginFlyvemdmWellknownpath::prepareInputForUpdate(array $input)
 
 Prepare input datas for updating the item
 
@@ -79,7 +79,7 @@ Prepare input datas for updating the item
 
 
 #### Arguments
-* $input **mixed** - &lt;p&gt;datas used to update the item&lt;/p&gt;
+* $input **array** - &lt;p&gt;data used to update the item&lt;/p&gt;
 
 
 

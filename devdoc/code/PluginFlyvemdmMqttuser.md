@@ -83,7 +83,7 @@ Methods
 
 ### hashPassword
 
-    string PluginFlyvemdmMqttuser::hashPassword(\unknown $clearPassword)
+    string PluginFlyvemdmMqttuser::hashPassword(string $clearPassword)
 
 Hash a password
 
@@ -93,7 +93,7 @@ Hash a password
 
 
 #### Arguments
-* $clearPassword **unknown**
+* $clearPassword **string**
 
 
 
@@ -131,7 +131,7 @@ http://stackoverflow.com/a/31284266
 
 ### getByUser
 
-    mixed PluginFlyvemdmMqttuser::getByUser(\unknown $user)
+    mixed PluginFlyvemdmMqttuser::getByUser(string $user)
 
 Retrieve a mqtt user by name
 
@@ -141,7 +141,7 @@ Retrieve a mqtt user by name
 
 
 #### Arguments
-* $user **unknown**
+* $user **string**
 
 
 

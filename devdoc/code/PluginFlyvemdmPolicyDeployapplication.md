@@ -123,7 +123,7 @@ Returns an array describing the policy applied vith the given value and item
 
 ### unicityCheck
 
-    mixed PluginFlyvemdmPolicyInterface::unicityCheck(\unknown $value, \unknown $itemtype, \unknown $itemId, \PluginFlyvemdmFleet $fleet)
+    mixed PluginFlyvemdmPolicyInterface::unicityCheck(string $value, string $itemtype, integer $itemId, \PluginFlyvemdmFleet $fleet)
 
 Check the unicity of the policy
 
@@ -134,16 +134,16 @@ Check the unicity of the policy
 
 
 #### Arguments
-* $value **unknown**
-* $itemtype **unknown**
-* $itemId **unknown**
+* $value **string**
+* $itemtype **string**
+* $itemId **integer**
 * $fleet **[PluginFlyvemdmFleet](PluginFlyvemdmFleet)**
 
 
 
 ### conflictCheck
 
-    mixed PluginFlyvemdmPolicyInterface::conflictCheck(\unknown $value, \unknown $itemtype, \unknown $itemId, \PluginFlyvemdmFleet $fleet)
+    mixed PluginFlyvemdmPolicyInterface::conflictCheck(string $value, string $itemtype, integer $itemId, \PluginFlyvemdmFleet $fleet)
 
 Check there is not a conflict with an already applied policy
 
@@ -154,9 +154,9 @@ Check there is not a conflict with an already applied policy
 
 
 #### Arguments
-* $value **unknown**
-* $itemtype **unknown**
-* $itemId **unknown**
+* $value **string**
+* $itemtype **string**
+* $itemId **integer**
 * $fleet **[PluginFlyvemdmFleet](PluginFlyvemdmFleet)**
 
 

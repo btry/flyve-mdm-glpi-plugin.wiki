@@ -58,7 +58,7 @@ Methods
 
 ### getFromDBBySymbol
 
-    boolean PluginFlyvemdmPolicy::getFromDBBySymbol($symbol)
+    boolean PluginFlyvemdmPolicy::getFromDBBySymbol(string $symbol)
 
 Finds the symbol that matches the argument
 
@@ -68,7 +68,7 @@ Finds the symbol that matches the argument
 
 
 #### Arguments
-* $symbol **mixed**
+* $symbol **string**
 
 
 

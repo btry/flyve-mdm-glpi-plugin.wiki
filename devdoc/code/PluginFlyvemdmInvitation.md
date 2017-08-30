@@ -59,7 +59,7 @@ Methods
 
     array PluginFlyvemdmInvitation::getEnumInvitationStatus()
 
-Gets the status of the invitations
+Gets the possibles statuses that an invitation can have
 
 
 
@@ -89,7 +89,7 @@ Localized name of the type
 
     string PluginFlyvemdmInvitation::getMenuPicture()
 
-Returns the picture file for the menu
+Returns the URI to the picture file relative to the front/folder of the plugin
 
 
 
@@ -119,7 +119,7 @@ Returns the picture file for the menu
 
     array|false PluginFlyvemdmInvitation::prepareInputForAdd(array $input)
 
-Prepare input datas for adding the item
+Prepares input to follow the most used description convention
 
 
 
@@ -127,7 +127,7 @@ Prepare input datas for adding the item
 
 
 #### Arguments
-* $input **array**
+* $input **array** - &lt;p&gt;the data to use when creating a new row in the DB&lt;/p&gt;
 
 
 
@@ -329,7 +329,7 @@ Show form for edition
 
     string PluginFlyvemdmInvitation::showMassiveActionInviteUser()
 
-Display the massive actions related to the invitation of the user
+Displays the massive actions related to the invitation of the user
 
 
 

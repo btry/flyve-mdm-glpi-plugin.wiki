@@ -37,7 +37,7 @@ Displays the graphic of the invitations
 
     string PluginFlyvemdmGraph::showDevicesPerOSVersion()
 
-Display the devices per operating system version
+Displays the devices per operating system version
 
 
 

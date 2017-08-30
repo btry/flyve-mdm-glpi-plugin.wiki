@@ -62,3 +62,21 @@ Display massive actions
 * $massiveactionparams **array**
 
 
+
+### getEnumValues
+
+    mixed PluginFlyvemdmCommon::getEnumValues($table, $field)
+
+
+
+
+
+* Visibility: **public**
+* This method is **static**.
+
+
+#### Arguments
+* $table **mixed**
+* $field **mixed**
+
+
