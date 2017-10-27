@@ -36,7 +36,7 @@ You will probably ask why you need a specific version of GLPI. Flyve MDM relies 
 |GLPI|9.1.1|9.1.2|9.1.3|9.2.0|
 |:----|----|----|----|---|
 |**Flyve MDM**|1.x.x|1.x.x|1.x.x| 2.0.0-dev |
-|**FusionInventory**|9.1-1.1|9.1-1.1|9.1-1.1|master branch|
+|**FusionInventory**|9.1-1.1|9.1-1.1|9.1-1.1|9.2+1.0|
 
 You should have a directory structure like this :
 
