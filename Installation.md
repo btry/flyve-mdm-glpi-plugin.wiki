@@ -277,7 +277,7 @@ Restart Mosquitto
 Test you can successfully connect to mosquitto
 
 ```
-mosquitto_sub -h ip_of_mosquitto -t "#"  -p 8883 --cafile /tmp/mycert.pem --capath /etc/ssl/certs/
+mosquitto_sub -h ip_of_mosquitto -t "#"  -p 8883 -i test-client --cafile /tmp/mycert.pem --capath /etc/ssl/certs/
 ```
 
 #### disable default unencrypted listener
