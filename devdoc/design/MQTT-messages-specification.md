@@ -132,6 +132,7 @@ Expected answer
 Sub topic ```Status/Geolocation```
 ```  {"latitude":48.1054276,"longitude":-1.67820699,"datetime":1476345332}  ```
 
+Note: the datetime is in Unix time format, and *must* be on UTC timezone for proper save in DB by the backend.
 
 ## Unenroll query
 
