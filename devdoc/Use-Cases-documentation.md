@@ -3,3 +3,4 @@
 * [Agent token renew](Agent_token_renew)
 * [Agent online status](Agent_online_status)
 * [Update user](Update_user)
+* [Agent deletion](Agent_deletion)
