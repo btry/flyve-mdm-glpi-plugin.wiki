@@ -343,3 +343,15 @@ sudo cd /etc/init
 sudo ln -s /var/www/html/glpi/plugins/flyvemdm/scripts/service.sh /etc/init.d/flyvemdm
 sudo update-rc.d flyvemdm defaults
 ```
+
+
+## Optional features
+
+### Orion malware scanner
+
+If the Orion plugin is installed and ebabled, when you upload a package to Flyve MDM the package will be submitted to the online Orion malware scanner. This third party service will produce a report to evaluate the risk level of the package.
+
+#### Installation
+
+Download and intall the Orion plugin for GLPI. Open its configuration page in Setup > Plugins > Orion. Set your user name and the API key you obtained to access the web service.
+ 
