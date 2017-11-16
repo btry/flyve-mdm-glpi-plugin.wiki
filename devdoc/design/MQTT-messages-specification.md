@@ -290,10 +290,29 @@ Deployment and removal of application may share the same MQTT message.
 ```json
 {
     "camera": [
-        { "disableCamera" : "true|false", "taskId": "25"}
+        { "disableCamera" : "true|false", "taskId": "25" }
     ]
 }
 ```
+
+### MDM configuration policies
+
+These policies are used to update the configuration of the MDM and the enrolled agents.
+
+To be used with care because offline devices cannot receive immediately the new settings. Therefore it is required to configure the backend and the message queing server both both the old and new settings until all devices are migrated.
+
+   
+
+#### Example to turn on or off TLS for MQTT 
+
+```json
+{
+   "MDM": [
+      { "useTLS": "true|false", "taskId": "25" }
+   ]
+}
+```
+
 
 ### Device access policies
 
